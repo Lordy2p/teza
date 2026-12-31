@@ -1,0 +1,2355 @@
+{
+"schemaVersion": "1.0.0",
+"videos": [
+{
+"videoId": "k9m2p4",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/sola_x4b8.mp4",
+"videoTitle": "Zero Regrets: The Four-Million-Naira Gamble",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How much did Sola and her husband borrow to finance their relocation to the UK?",
+"options": [
+"Two million naira",
+"Three million naira",
+"Four million naira",
+"Five million naira"
+],
+"correctAnswerIndex": 2,
+"explanation": "They sold all their belongings and borrowed four million naira to relocate abroad."
+},
+{
+"questionText": "What subject did Sola teach at Stardom Schools before relocating to the United Kingdom?",
+"options": [
+"Home Economics",
+"Fine Arts",
+"Geography",
+"Chemistry"
+],
+"correctAnswerIndex": 0,
+"explanation": "Sola was Stardom's Home Economics teacher before leaving for London on 'sick leave.'"
+},
+{
+"questionText": "Six months after landing in London, Sola confided in Principal Bepo, who had once saved her from dismissal over a casual creche she opened near Stardom.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "v3n8q1",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/nicholas_j2w9.mp4",
+"videoTitle": "Silent Storm on Open Day",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Which class was Nicholas in at Stardom Schools during the Open Day incident?",
+"options": [
+"JSS 1",
+"JSS 2",
+"SSS 1",
+"SSS 2"
+],
+"correctAnswerIndex": 1,
+"explanation": "Nicholas was in JSS 2, while his elder sister Dorah was in SSS 2."
+},
+{
+"questionText": "Mr. Guta checked his son's English notebook and stormed out without saying a single word to Nicholas or Mr. Fafore.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+},
+{
+"questionText": "Mr. Fafore only learned of Mr. Guta's anger after the Managing Director summoned Principal Bepo to her office.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "r5t7y2",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/student_m6c3.mp4",
+"videoTitle": "Welcome to Stardom: Badagry Adventures",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Which historic coastal town hosted Stardom's 'Welcome to Stardom' JSS 1 orientation excursion?",
+"options": [
+"Jos",
+"Ile-Ife",
+"Ibadan",
+"Badagry"
+],
+"correctAnswerIndex": 3,
+"explanation": "Stardom's JSS 1 orientation trip took students to Badagry's white sands and historic sites."
+},
+{
+"questionText": "Who built the First Storey Building in Nigeria located in Badagry in 1846?",
+"options": [
+"Ajayi Crowther",
+"Henry Townsend",
+"Seriki Abass",
+"Chief David Aje"
+],
+"correctAnswerIndex": 1,
+"explanation": "Henry Townsend built Nigeria's First Storey Building in 1846, where Ajayi Crowther translated the Yoruba Bible."
+},
+{
+"questionText": "In what year was Nigeria's first primary school established in the Tapo area of Badagry?",
+"options": [
+"1843",
+"1846",
+"1900",
+"1925"
+],
+"correctAnswerIndex": 0,
+"explanation": "The Anglican Nursery and Primary School in Badagry was established in 1843."
+}
+]
+}
+]
+},
+{
+"videoId": "b8d4f6",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/akindele_p1k5.mp4",
+"videoTitle": "Seventy and Sorting Mail in America",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What casual job did Akindele see seventy-year-old retired Nigerian permanent secretaries doing in the United States?",
+"options": [
+"Driving cabs",
+"Cleaning offices",
+"Sorting mail",
+"Serving food"
+],
+"correctAnswerIndex": 2,
+"explanation": "Akindele pitied seventy-year-old retired permanent secretaries shaking as they sorted mail in America."
+},
+{
+"questionText": "Akindele's account reflects a major theme of the novel: the stark contrast between prestigious titles in Nigeria and grueling casual labour abroad.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "h2j9l3",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/staff_r8v2.mp4",
+"videoTitle": "Tightening the Grip on the Cooperative",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How much money was sitting in the Stardom staff cooperative society's purse when the MD requested its account details?",
+"options": [
+"N50 million",
+"N95 million",
+"N17 million",
+"N2 million"
+],
+"correctAnswerIndex": 1,
+"explanation": "The cooperative account held N95 million in its purse, with over N50 million loaned out."
+},
+{
+"questionText": "Who expressed fear that staff might use the cooperative funds to rebel and establish their own school?",
+"options": [
+"Mr. Ope Wande",
+"Martins Bayo",
+"Chief Mrs. Solape Bayo",
+"Oye Bayo"
+],
+"correctAnswerIndex": 2,
+"explanation": "The board chairman, Chief Mrs. Solape Bayo, likened the rich cooperative to hanging a snake in the roof."
+}
+]
+}
+]
+},
+{
+"videoId": "c4x6z8",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_n3q7.mp4",
+"videoTitle": "Lines No Teacher Should Cross",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Which of the following is NOT listed by Principal Bepo as an offence warranting staff dismissal?",
+"options": [
+"Perennial incompetence",
+"Result-altering",
+"Suspected child abuse",
+"Arriving late once"
+],
+"correctAnswerIndex": 3,
+"explanation": "Bepo agreed with sacking staff for incompetence, result-altering, or child abuse—not a single late arrival."
+}
+]
+}
+]
+},
+{
+"videoId": "w7p1s5",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/student_t9d4.mp4",
+"videoTitle": "Opening Notes for the Principal's Finale",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What time slot was dedicated to Principal Bepo's grand Friday farewell programme?",
+"options": [
+"1:00 pm to 3:00 pm",
+"8:00 am to 10:00 am",
+"11:00 am to 1:00 pm",
+"3:00 pm to 5:00 pm"
+],
+"correctAnswerIndex": 0,
+"explanation": "The choir opened Bepo's farewell during the 1:00 pm to 3:00 pm Friday slot before skits and dances."
+},
+{
+"questionText": "Stardom Schools converted its routine Friday socio-cultural programme into a memorable grand send-off for Principal Bepo.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "e9u3a2",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_k5f1.mp4",
+"videoTitle": "Four Years to Fifty-Five",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "At what age did Principal Bepo originally plan to retire and pursue entrepreneurship?",
+"options": [
+"Fifty",
+"Fifty-five",
+"Sixty",
+"Sixty-five"
+],
+"correctAnswerIndex": 1,
+"explanation": "Bepo was four years away from his planned retirement age of fifty-five."
+},
+{
+"questionText": "What specifically drew Bepo to entrepreneurship as he approached retirement?",
+"options": [
+"Quick wealth without effort",
+"Freedom and confidence of businessmen",
+"Pressure from his wife Seri",
+"Escaping teaching duties"
+],
+"correctAnswerIndex": 1,
+"explanation": "Bepo admired the freedom and confidence successful businessmen enjoyed despite business challenges."
+}
+]
+}
+]
+},
+{
+"videoId": "g6y4m9",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/guta_w2z8.mp4",
+"videoTitle": "Zero Sympathy in the MD's Office",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How did Mr. Guta feel when the Managing Director ordered Mr. Fafore's immediate dismissal?",
+"options": [
+"Deeply remorseful",
+"Calm and pacified",
+"Anxious and hesitant",
+"Outraged at the MD"
+],
+"correctAnswerIndex": 1,
+"explanation": "Mr. Guta sat completely calm and pacified, feeling zero sympathy for Mr. Fafore."
+},
+{
+"questionText": "Who were Mr. Guta's two children attending Stardom Schools?",
+"options": [
+"Bibi and Tim",
+"Nike and Kike",
+"Dorah and Nicholas",
+"Favour and Iyi"
+],
+"correctAnswerIndex": 2,
+"explanation": "Mr. Guta was the father of Dorah in SSS 2 and Nicholas in JSS 2."
+},
+{
+"questionText": "Mr. Guta's complaint stemmed from a grammatical rule in Nicholas's English notebook that he mistakenly believed was wrong.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "n1v8c7",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_h7m3.mp4",
+"videoTitle": "Speechless After the Midnight Ritual",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How did Beesway's Director, Mr. Egi, try to justify burying a cow alive at midnight?",
+"options": [
+"As a security measure",
+"As a prayer for his late father",
+"As a traditional feast",
+"As an agricultural test"
+],
+"correctAnswerIndex": 1,
+"explanation": "Mr. Egi apologized and claimed the live cow burial was merely a prayer for his late father."
+},
+{
+"questionText": "Why did Bepo ultimately walk away voluntarily from Beesway Group of School?",
+"options": [
+"Low salary",
+"The school's name blunder",
+"An ungodly midnight ritual",
+"A quarrel with parents"
+],
+"correctAnswerIndex": 2,
+"explanation": "Bepo left Beesway over the ungodly midnight ritual, not the 'Group of School' grammar blunder."
+}
+]
+}
+]
+},
+{
+"videoId": "q3b5t9",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/student_c4l6.mp4",
+"videoTitle": "Raising the Mic for Principo",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What height contrast drew smiles and cheers on stage right before Bepo's emotional speech?",
+"options": [
+"6'2 inches Bepo and 4'9 inches MD",
+"6'0 inches Bepo and 5'2 inches VP",
+"6'4 inches Bepo and 4'11 inches MD",
+"5'10 inches Bepo and 4'8 inches MD"
+],
+"correctAnswerIndex": 0,
+"explanation": "Six-foot-two Principal Bepo had to raise the microphone from the four-foot-nine MD's height."
+},
+{
+"questionText": "The lighthearted moment briefly eased the emotional tension in the hall before Bepo's farewell address.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "f8k2d4",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/ignatius_y9p2.mp4",
+"videoTitle": "The Visa DNA Bombshell",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What shattered Mr. Ignatius's family relocation plan during the advanced stage of visa processing?",
+"options": [
+"Visa fee hike",
+"A paternity DNA test",
+"Loss of his oil firm job",
+"Expired passports"
+],
+"correctAnswerIndex": 1,
+"explanation": "A DNA test on their three children revealed Ibe was not the biological father of Favour."
+},
+{
+"questionText": "What side business had Mr. Ignatius wound down in preparation for relocating abroad?",
+"options": [
+"Transport business",
+"Clearing and forwarding",
+"Poultry farming",
+"Real estate agency"
+],
+"correctAnswerIndex": 1,
+"explanation": "Besides his oil firm manager role, Ibe had wound down his clearing and forwarding side business."
+},
+{
+"questionText": "Which of the Ignatius children began asking suspicious questions about why the embassy denied their visas?",
+"options": [
+"Favour",
+"Iyi",
+"Nicholas",
+"Tim"
+],
+"correctAnswerIndex": 1,
+"explanation": "Favour's brother Iyi grew suspicious and began asking disturbing questions about the visa denial."
+}
+]
+}
+]
+},
+{
+"videoId": "p4r7x1",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_a6v5.mp4",
+"videoTitle": "Retirement Dreams in Nigeria",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Which of these business ventures did Bepo NOT mention exploring for retirement in Nigeria?",
+"options": [
+"Building a school",
+"Transportation",
+"Farming and food businesses",
+"Oil and gas exploration"
+],
+"correctAnswerIndex": 3,
+"explanation": "Bepo considered establishing a school, transportation, farming, or food businesses—not oil and gas."
+},
+{
+"questionText": "Earlier in his career, Bepo and a colleague had co-founded a school called Fruitful Future, which closed after access roads collapsed and a burst water pipe ruined the area.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "s2w9j6",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/audu_e3n8.mp4",
+"videoTitle": "Airport Drama, Bell Reality",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What was the real reason Mr. Audu dramatically stormed out of the staffroom yelling, 'I'm heading to the airport!'?",
+"options": [
+"He was actually flying to London",
+"The bell had rung and he was late for class",
+"The MD summoned him",
+"He was angry with Bepo"
+],
+"correctAnswerIndex": 1,
+"explanation": "Audu's dramatic exit was pure comedy—the school bell had rung and he was late for his class."
+},
+{
+"questionText": "Known for his biting humour, Mr. Audu taught Fine Arts at Stardom Schools.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "z5m1h8",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/teacher_b4g7.mp4",
+"videoTitle": "The Chuckle That Shocked the Staffroom",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Why did Stardom teachers gasp and fear Principal Bepo would be sacked next during the emergency staff meeting?",
+"options": [
+"He walked out of the meeting",
+"He chuckled at the MD's grammar rant",
+"He tore up a sack letter",
+"He shouted at Mr. Guta"
+],
+"correctAnswerIndex": 1,
+"explanation": "Staff gasped in shock when Bepo actually chuckled at the furious MD's grammar rant."
+},
+{
+"questionText": "Bepo's quiet confidence came from knowing that Mr. Fafore's English note was grammatically correct.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "t6l3v9",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/fafore_d8r1.mp4",
+"videoTitle": "'You Have to Go'",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What immediately flashed through Mr. Fafore's mind when Bepo delivered the MD's dismissal order?",
+"options": [
+"His unplastered house in Ifo",
+"His heavily pregnant wife and unpaid fees",
+"His cooperative loan",
+"Moving to the UK"
+],
+"correctAnswerIndex": 1,
+"explanation": "Crashing into Bepo's sofa, Fafore could only picture his heavily pregnant wife and unpaid fees."
+},
+{
+"questionText": "Despite being a graduate of 22 years, what was Mr. Fafore's monthly salary at Stardom?",
+"options": [
+"N175,000",
+"N300,000",
+"N400,000",
+"N170,000"
+],
+"correctAnswerIndex": 0,
+"explanation": "Mr. Fafore earned N175,000 monthly, which made Lekki rents completely unaffordable for him."
+},
+{
+"questionText": "What time did Mr. Fafore wake up daily in Ifo, Ogun State, to guarantee punctuality at Stardom?",
+"options": [
+"5:30 am",
+"5:00 am",
+"4:00 am",
+"3:00 am"
+],
+"correctAnswerIndex": 2,
+"explanation": "Fafore woke up latest 4:00 am and left at 4:30 am, twice winning the Most Punctual Teacher Award."
+}
+]
+}
+]
+},
+{
+"videoId": "y9c4n2",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/guard_f5s3.mp4",
+"videoTitle": "Long Break Discovery at the Back Gate",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Which security guard escorted the Managing Director when she walked out during long break?",
+"options": [
+"Amos",
+"Jombo",
+"Oyelana",
+"Wande"
+],
+"correctAnswerIndex": 1,
+"explanation": "The MD ordered the back gate guard to stay at his post while Jombo escorted her."
+},
+{
+"questionText": "What gave away the owners of the cars parked on the school's fenced land?",
+"options": [
+"Staff ID cards on dashboards",
+"Stardom stickers on the cars",
+"Driver uniforms",
+"School plate numbers"
+],
+"correctAnswerIndex": 1,
+"explanation": "Minutes after leaving the gate, the MD found staff cars wearing Stardom stickers."
+}
+]
+}
+]
+},
+{
+"videoId": "d1q7b5",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/love_k2x9.mp4",
+"videoTitle": "Midnight Screams Over Mr. Wala",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Who were Love's two siblings jolted awake or involved in the terrifying nightmare incident?",
+"options": [
+"Nike and Kike",
+"Dorah and Nicholas",
+"Bibi and Tim",
+"Jide and Kemi"
+],
+"correctAnswerIndex": 2,
+"explanation": "Love and her brother Tim were rudely jolted awake when their sister Bibi screamed in terror."
+},
+{
+"questionText": "Bibi was terrified of her Government teacher, Mr. Ayesoro, whom she nicknamed 'Mr. Wala' in her nightmares.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "m3f8p6",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_v7w4.mp4",
+"videoTitle": "Hired in One Chat",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Who was the late founder of Stardom Schools who personally interviewed and hired Bepo?",
+"options": [
+"Chief Waliem",
+"Chief David Aje",
+"Chief Bayo",
+"Mr. Egi"
+],
+"correctAnswerIndex": 1,
+"explanation": "Unlike others who faced panels, Chief David Aje read Bepo's CV, chatted with him once, and hired him."
+},
+{
+"questionText": "Bepo went on to serve Stardom Schools for 24 remarkable years, earning a reputation as a true school builder.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "j7x2r4",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_q9t1.mp4",
+"videoTitle": "Seven-Year-Olds Saying 'Japa'",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Why did Principal Bepo feel guilty during his farewell with his landlord's grandchildren?",
+"options": [
+"He owed rent",
+"He was abandoning his free weekend coaching with Jide",
+"He forgot their gifts",
+"He missed Kemi's birthday"
+],
+"correctAnswerIndex": 1,
+"explanation": "Bepo felt guilty leaving behind his free weekend coaching sessions with Jide."
+},
+{
+"questionText": "How old was Kemi when her use of the word 'Japa' made Bepo uneasy?",
+"options": [
+"Five years old",
+"Seven years old",
+"Nine years old",
+"Twelve years old"
+],
+"correctAnswerIndex": 1,
+"explanation": "Hearing seven-year-old Kemi casually use the word 'Japa' deeply unsettled Bepo."
+}
+]
+}
+]
+},
+{
+"videoId": "u4n6k8",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/grace_m1z5.mp4",
+"videoTitle": "Borrowing a Leaf or a Loan?",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "To whom was Mrs. Grace Apeh explaining the idiom 'borrow a leaf' before Mr. Audu cracked a joke?",
+"options": [
+"Mr. Oyelana",
+"Mr. Amos",
+"Mr. Fafore",
+"Mr. Ukaku"
+],
+"correctAnswerIndex": 1,
+"explanation": "The VP tried explaining to Mr. Amos that 'borrow a leaf' meant emulating Bepo."
+},
+{
+"questionText": "Mr. Audu hilariously hijacked the phrase and turned it into a joke about taking a loan from the school cooperative.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "a8v5e3",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/taye_p3c6.mp4",
+"videoTitle": "Relieved to Escape the F9 Axe",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What subject did Miss Taye Kareem teach at Stardom Schools?",
+"options": [
+"Chemistry",
+"Igbo Language",
+"Geography",
+"Government"
+],
+"correctAnswerIndex": 2,
+"explanation": "Miss Taye Kareem was Stardom's Geography teacher."
+},
+{
+"questionText": "What was Stardom management's strict penalty if any student scored an F9 in a teacher's WASSCE subject?",
+"options": [
+"Salary deduction",
+"Working suspension",
+"Instant dismissal",
+"Transfer to Stardom Hub"
+],
+"correctAnswerIndex": 2,
+"explanation": "Scoring an F9 meant an instant sack at Stardom, so two D grades still left Miss Kareem relieved."
+}
+]
+}
+]
+},
+{
+"videoId": "l2g9s7",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/parent_h4b2.mp4",
+"videoTitle": "'Oluwa Gba Mi O!' — Rumours at Dawn",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Who did the anxious Yoruba mother immediately call upon hearing Principal Bepo was crying at assembly?",
+"options": [
+"The Managing Director",
+"The Vice Principal",
+"The Chapel Prefect",
+"The Guidance Counsellor"
+],
+"correctAnswerIndex": 1,
+"explanation": "Alarmed by rumours of Bepo crying 'Oluwa gba mi o!'', the parent immediately called the VP."
+},
+{
+"questionText": "At the start of the story, Bepo's inexplicable weeping on the assembly ground shocked both students and staff before he revealed his UK relocation.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "x5t1d9",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/audu_w8j3.mp4",
+"videoTitle": "How 'The Lekki Headmaster' Was Born",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "For how many years did Bepo serve as Headmaster of Stardom Kiddies, the nursery and primary arm?",
+"options": [
+"Two years",
+"Four years",
+"Seven years",
+"Ten years"
+],
+"correctAnswerIndex": 1,
+"explanation": "Bepo spent four years as Headmaster of Stardom Kiddies out of his 24 years at Stardom."
+},
+{
+"questionText": "Which TV drama character did Mr. Audu compare Bepo to when coining 'The Lekki Headmaster'?",
+"options": [
+"Chief Zebrudaya",
+"King Oloja in Village Headmaster",
+"Papa Ajasco",
+"Samanja"
+],
+"correctAnswerIndex": 1,
+"explanation": "Audu joked that Bepo settled staff 'roforofos' just like King Oloja in Village Headmaster."
+}
+]
+}
+]
+},
+{
+"videoId": "c9h4y1",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_r6n7.mp4",
+"videoTitle": "From Breaking Even to Fifteen Hundred",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How large had Stardom Schools' community grown by the time Principal Bepo was departing?",
+"options": [
+"Five hundred",
+"One thousand",
+"Fifteen hundred",
+"Three thousand"
+],
+"correctAnswerIndex": 2,
+"explanation": "From struggling to break even 24 years earlier, Stardom grew into an A-list community of 1,500."
+},
+{
+"questionText": "Parents, employers, and stakeholders widely regarded Principal Bepo as a foundational school builder for Stardom's transformation.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "w3k8m5",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/grace_t2f9.mp4",
+"videoTitle": "Big Shoes at Morning Assembly",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How did Vice Principal Mrs. Grace Apeh feel about her speech at the first assembly after Bepo's departure?",
+"options": [
+"Proud that she outperformed him",
+"It didn't strike his usual chord",
+"Angry at the noisy students",
+"Relieved to finally lead"
+],
+"correctAnswerIndex": 1,
+"explanation": "Mrs. Apeh humbly admitted her speech didn't strike Bepo's usual chord with the students."
+}
+]
+}
+]
+},
+{
+"videoId": "b6p2q4",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/ayesoro_s5d8.mp4",
+"videoTitle": "Blue House to Green House",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Which sports house was Bibi reassigned to after screaming in fright at Mr. Ayesoro during basketball practice?",
+"options": [
+"Red House",
+"Yellow House",
+"Green House",
+"White House"
+],
+"correctAnswerIndex": 2,
+"explanation": "Bibi was moved from Blue House to Green House, where her brother Tim belonged."
+},
+{
+"questionText": "What physical feature of Mr. Ayesoro frightened young Bibi?",
+"options": [
+"His booming voice",
+"His prominent tribal marks",
+"His tall stature",
+"His thick beard"
+],
+"correctAnswerIndex": 1,
+"explanation": "Mr. Ayesoro had deep, prominent tribal marks that triggered Bibi's nightmares."
+},
+{
+"questionText": "Mr. Ayesoro was formerly a Government teacher and Blue House officer at Stardom Schools.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "r8z3v1",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/ibidun_l9k4.mp4",
+"videoTitle": "Pragmatism Over Panic: Transferring Ayesoro",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Where did Stardom management quietly transfer Mr. Ayesoro after the Ladele family's complaint?",
+"options": [
+"Stardom Kiddies",
+"Stardom Hub",
+"The Bursary",
+"The Library"
+],
+"correctAnswerIndex": 1,
+"explanation": "Management moved Mr. Ayesoro to Stardom Hub, the company's property wing."
+},
+{
+"questionText": "What was the MD's primary business reason for moving Mr. Ayesoro out of the classroom?",
+"options": [
+"He was incompetent",
+"To avoid losing Bibi and her siblings to a rival school",
+"He asked for a transfer",
+"His subject was dropped"
+],
+"correctAnswerIndex": 1,
+"explanation": "The MD couldn't risk losing three fee-paying Ladele siblings to another private school."
+}
+]
+}
+]
+},
+{
+"videoId": "n7j5f2",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/student_g3x6.mp4",
+"videoTitle": "An Empty Assembly Without Principoo",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What affectionate nickname did Stardom students use for Principal Bepo?",
+"options": [
+"Headie",
+"Principoo",
+"Oga Bepo",
+"Uncle B"
+],
+"correctAnswerIndex": 1,
+"explanation": "Students affectionately called Principal Bepo 'Principoo' and deeply missed his presence."
+},
+{
+"questionText": "On Tuesdays and Thursdays, Stardom's assembly used the second stanza of Nigeria's National Anthem as its opening prayer.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "k1d9w6",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/ignatius_c7m2.mp4",
+"videoTitle": "Ordered Out of Home",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What ultimatum did Mr. Ignatius give his wife after the visa DNA test results?",
+"options": [
+"Retake the test abroad",
+"Leave with Favour to stay with Favour's father",
+"Resign from her job",
+"Move to Canada alone"
+],
+"correctAnswerIndex": 1,
+"explanation": "Convinced she cheated, Ibe ordered Mrs. Ignatius and Favour to go stay with Favour's father."
+},
+{
+"questionText": "What traditional crafts had Mrs. Ignatius learned in preparation for relocating abroad?",
+"options": [
+"Catering and baking",
+"Tailoring and Yoruba hairdressing",
+"Nursing and caregiving",
+"Photography and makeup"
+],
+"correctAnswerIndex": 1,
+"explanation": "She quit her clerical job after learning tailoring and Yoruba braiding (suku, kojusoko, onilegogoro)."
+}
+]
+}
+]
+},
+{
+"videoId": "e4s6b8",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_z1p9.mp4",
+"videoTitle": "Nightmare of Seven Million Slaves",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "At approximately what time did Bepo's flight take off before he had his terrifying slavery nightmare?",
+"options": [
+"5:30 pm",
+"8:15 pm",
+"10:45 pm",
+"12:00 am"
+],
+"correctAnswerIndex": 2,
+"explanation": "The plane took off around 10:45 pm, after which Bepo dreamt of seven million slaves being whipped."
+},
+{
+"questionText": "In Bepo's nightmare at the Heritage Slave Museum, what did the white master order him to do?",
+"options": [
+"Run away",
+"Enter the slave ship",
+"Count the chains",
+"Whip the captives"
+],
+"correctAnswerIndex": 1,
+"explanation": "After Bepo counted seven million captives, a white man pointed to the ship and ordered, 'Enter!'"
+},
+{
+"questionText": "Bepo viewed the modern 'Japa' exodus of Nigerians taking odd jobs abroad as a painful echo of the Trans-Atlantic Slave Trade.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "v9t2h4",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/akindele_n8q3.mp4",
+"videoTitle": "Building the Base Before the Kids Come",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Why had Akindele not yet invited his children to join him in the United States?",
+"options": [
+"Their visas were denied",
+"He wanted to align with his wife and solidify their finances",
+"They preferred Nigerian schools",
+"He was returning home soon"
+],
+"correctAnswerIndex": 1,
+"explanation": "Akindele wanted to fine-tune plans with his wife and build a solid financial base first."
+}
+]
+}
+]
+},
+{
+"videoId": "q8m3x7",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_j4r2.mp4",
+"videoTitle": "Wild Migration Tales: The Bigamy Fallout",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "In the cautionary migration tale Bepo recalled, why was a Nigerian man abroad legally stripped of everything by his wife?",
+"options": [
+"Tax evasion",
+"A bigamy case",
+"Visa fraud",
+"Domestic debt"
+],
+"correctAnswerIndex": 1,
+"explanation": "The man was legally stripped of all his assets by his wife following a bigamy case abroad."
+},
+{
+"questionText": "Bepo also heard about Hope, an accountant whose wife stopped funding his UK Master's degree just four months after they arrived.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "p2f6c9",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/angel_k7v1.mp4",
+"videoTitle": "Seven Years of Student Voices",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What student leadership position did Angel hold at Stardom Schools?",
+"options": [
+"Head Boy",
+"Chapel Prefect",
+"Social Prefect",
+"Library Prefect"
+],
+"correctAnswerIndex": 1,
+"explanation": "Angel was Stardom's Chapel Prefect who announced pep talks and called for decorum."
+},
+{
+"questionText": "How many years earlier had Principal Bepo introduced the morning student pep talk?",
+"options": [
+"Four years",
+"Five years",
+"Seven years",
+"Ten years"
+],
+"correctAnswerIndex": 2,
+"explanation": "Bepo introduced the morning pep talk seven years earlier to give students a voice."
+}
+]
+}
+]
+},
+{
+"videoId": "h5y1n3",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_d2b8.mp4",
+"videoTitle": "Three Hours and a Forgotten Phone",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Where did Bepo realize he had left his phone during three exciting hours with his Stardom family at the airport?",
+"options": [
+"In Mr. Ogunwale's Honda Pilot",
+"In his jacket pocket",
+"At the check-in counter",
+"In his suitcase"
+],
+"correctAnswerIndex": 1,
+"explanation": "Bepo was so engrossed with his colleagues that he forgot his phone was in his jacket pocket the whole time."
+}
+]
+}
+]
+},
+{
+"videoId": "g9w4l6",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_x5e3.mp4",
+"videoTitle": "Friday's Grand Send-Off",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Which student group 'stole the show' after the choir opened Bepo's Friday farewell programme?",
+"options": [
+"The Debate Club",
+"The Drama Club",
+"The Science Club",
+"The Press Club"
+],
+"correctAnswerIndex": 1,
+"explanation": "After the inspiring choir opened the programme, the drama club stole the show."
+},
+{
+"questionText": "Stardom repurposed its regular Friday socio-cultural slot into an unforgettable send-off for Principal Bepo.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "t3r7k2",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/mary_m9s4.mp4",
+"videoTitle": "From Zee World Back to Nollywood",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What TV channel was Mrs. Mary Ladele hooked on five months before falling back in love with Nollywood?",
+"options": [
+"Africa Magic",
+"Zee World",
+"Telemundo",
+"Channels TV"
+],
+"correctAnswerIndex": 1,
+"explanation": "She had been hooked on Zee World's Indian soaps until five cinema visits revived her love for Nollywood."
+},
+{
+"questionText": "Mrs. Mary Ladele lived in GRA, Lagos, with her children Bibi, Tim, and Love.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "d8z1p5",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/audu_h6c2.mp4",
+"videoTitle": "Bewitched by Stardom?",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Roughly how much was Principal Bepo's monthly salary at Stardom compared to his £3,600 UK teaching offer?",
+"options": [
+"N175,000",
+"N400,000",
+"N950,000",
+"N1,600,000"
+],
+"correctAnswerIndex": 1,
+"explanation": "Bepo earned about N400,000 at Stardom, while £3,600 converted to roughly N6 million."
+},
+{
+"questionText": "What profession did Bepo's wife, Seri, practice in the United Kingdom?",
+"options": [
+"Teacher",
+"Nurse",
+"Accountant",
+"Broadcaster"
+],
+"correctAnswerIndex": 1,
+"explanation": "Seri was a nurse in London, rumoured by Stardom staff to earn up to £10,000 monthly."
+}
+]
+}
+]
+},
+{
+"videoId": "f4b9j7",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/ogunwale_w3t8.mp4",
+"videoTitle": "Books First, Clothes Second",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What vehicle did Bepo's landlord, Mr. Ogunwale, use to carry Bepo's luggage to the airport?",
+"options": [
+"Toyota Sienna",
+"Pathfinder SUV",
+"Honda Pilot",
+"Mercedes Benz"
+],
+"correctAnswerIndex": 2,
+"explanation": "Mr. Ogunwale's Honda Pilot boot easily held Bepo's three bags."
+},
+{
+"questionText": "What amused Mr. Ogunwale most about how Bepo packed his three bags for London?",
+"options": [
+"He packed Nigerian food only",
+"He packed books first and clothes second",
+"He forgot his shoes",
+"He packed school uniforms"
+],
+"correctAnswerIndex": 1,
+"explanation": "True to his scholarly nature, Bepo filled his luggage with books first and clothes second."
+}
+]
+}
+]
+},
+{
+"videoId": "m6x2v8",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/kike_q5n1.mp4",
+"videoTitle": "Winning Dad Over to London",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Who is Kike's sister who joined her and their mother Seri in convincing Bepo to move to London?",
+"options": [
+"Favour",
+"Dorah",
+"Nike",
+"Kemi"
+],
+"correctAnswerIndex": 2,
+"explanation": "Seri conscripted both of their daughters, Nike and Kike, in the campaign to win Bepo over."
+},
+{
+"questionText": "Bepo's family lived in London, where Seri had already relocated before pressuring him to join them.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "s7k5c3",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_p8g4.mp4",
+"videoTitle": "The Hard Truth About Job Security",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "According to Bepo's entrepreneurship seminar coach, who can truly bank on job security?",
+"options": [
+"Senior principals",
+"Civil servants",
+"Only a successful business owner",
+"Oil firm managers"
+],
+"correctAnswerIndex": 2,
+"explanation": "The seminar coach taught Bepo that no employee—only a successful business owner—has true job security."
+}
+]
+}
+]
+},
+{
+"videoId": "z1n8r6",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_v2l9.mp4",
+"videoTitle": "No Bata? Bring the Djembe!",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What drum did Stardom's drama club improvise with when they lacked a Bata drum for the cultural dance finale?",
+"options": [
+"Talking drum",
+"Djembe",
+"Conga",
+"Snare drum"
+],
+"correctAnswerIndex": 1,
+"explanation": "Without a Bata drum, the resourceful students improvised with a djembe for the cultural finale."
+},
+{
+"questionText": "Watching the cultural dance made Bepo feel a deep sense of wistfulness about missing Nigeria's rich culture abroad.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "a5q3w9",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/director_f7y2.mp4",
+"videoTitle": "The Dumpsite Vegetables Proverb",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What grammatical error in Beesway's name sparked tension between Bepo and the school's Director?",
+"options": [
+"Misspelled 'Beesway'",
+"'Group of School' instead of 'Group of Schools'",
+"Wrong motto",
+"Missing apostrophe"
+],
+"correctAnswerIndex": 1,
+"explanation": "Bepo pointed out the singular blunder in 'Beesway Group of School,' which offended the Director."
+},
+{
+"questionText": "Using a sharp Yoruba proverb about a guilty hawker denying dumpsite vegetables, Mr. Egi refused to believe Bepo hadn't discussed the blunder with parents.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "y2h6m4",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/audu_b9k1.mp4",
+"videoTitle": "Saved by Google, Nearly Sacked by a Joke",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How was the Managing Director proven wrong about Mr. Fafore's English note during the emergency meeting?",
+"options": [
+"A dictionary in the library",
+"Google searches on smartphones",
+"A phone call to a professor",
+"Mr. Guta apologized first"
+],
+"correctAnswerIndex": 1,
+"explanation": "Smartphones and Google confirmed Mr. Fafore's grammar rule was right, stunning the MD into silence."
+},
+{
+"questionText": "What nearly happened to Mr. Audu after he cracked a joke to break the tense silence?",
+"options": [
+"He won a prize",
+"The MD nearly handed him Fafore's sack letter",
+"He was promoted",
+"Bepo sent him out"
+],
+"correctAnswerIndex": 1,
+"explanation": "Audu's cheeky joke during the awkward silence almost got him handed Mr. Fafore's dismissal letter."
+}
+]
+}
+]
+},
+{
+"videoId": "j4c8t1",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/ikenna_e5d7.mp4",
+"videoTitle": "Proud Poet-Mum: Ikenna's Jos Speech",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Which Nigerian city did Ikenna Egbu passionately praise during his Stardom morning pep talk?",
+"options": [
+"Badagry",
+"Ibadan",
+"Jos",
+"Abuja"
+],
+"correctAnswerIndex": 2,
+"explanation": "Ikenna thrilled the assembly with a poetic account of his school excursion to Jos, Plateau State."
+},
+{
+"questionText": "What were Ikenna Egbu's mother's two professions/accolades mentioned in the story?",
+"options": [
+"Nurse and writer",
+"Broadcaster and award-winning poet",
+"Lawyer and teacher",
+"Banker and singer"
+],
+"correctAnswerIndex": 1,
+"explanation": "Ikenna's mum was a broadcaster and an award-winning poet, inspiring his own poetic gift."
+},
+{
+"questionText": "Although Ikenna Egbu was an SSS 1 science student, he was widely respected at Stardom as a gifted poet.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "u9p3b7",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/ibidun_r4x8.mp4",
+"videoTitle": "Dress Codes and Open Day Standards",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How does Stardom Schools enforce and encourage its strict staff appearance standards?",
+"options": [
+"Fines only",
+"Firing violators and awarding the best-dressed teacher",
+"Providing free uniforms",
+"Issuing written warnings only"
+],
+"correctAnswerIndex": 1,
+"explanation": "Stardom has fired staff for flouting dress codes while awarding its best-dressed teacher every session."
+}
+]
+}
+]
+},
+{
+"videoId": "l6v2n8",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/grace_z3w5.mp4",
+"videoTitle": "Long Commutes for a Worthy Farewell",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Until what time did Mrs. Grace Apeh and three colleagues wait at the airport to see Bepo through check-in?",
+"options": [
+"3:00 pm",
+"4:30 pm",
+"5:30 pm",
+"7:00 pm"
+],
+"correctAnswerIndex": 2,
+"explanation": "They stayed with Bepo until check-in at 5:30 pm despite facing very long commutes home."
+},
+{
+"questionText": "Which colleague was heading back to Ikorodu after seeing Principal Bepo off at the airport?",
+"options": [
+"Mr. Oyelana",
+"Mr. Audu",
+"Mr. Amos",
+"Mrs. Grace Apeh"
+],
+"correctAnswerIndex": 1,
+"explanation": "Audu lived in Ikorodu, Oyelana in Mowe, Amos in Ojodu, and Mrs. Apeh in Ogba."
+}
+]
+}
+]
+},
+{
+"videoId": "x8d5f3",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_c1m6.mp4",
+"videoTitle": "Brown Roofs and J.P. Clark's Lines",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Which legendary poet's poem came to Bepo's mind as he viewed Ibadan's brown roofs from Molete and Bere?",
+"options": [
+"Wole Soyinka",
+"J.P. Clark",
+"Chinua Achebe",
+"Niyi Osundare"
+],
+"correctAnswerIndex": 1,
+"explanation": "The brown roofs reminded Bepo of J.P. Clark's famous poem 'Ibadan,' which he looked up on Google."
+},
+{
+"questionText": "Roughly how long did Bepo's Toyota Sienna trip from Ojota to Ibadan take thanks to road reconstruction?",
+"options": [
+"50 minutes",
+"2 hours",
+"3 hours",
+"30 minutes"
+],
+"correctAnswerIndex": 0,
+"explanation": "The newly reconstructed Lagos-Ibadan Expressway cut the trip down to barely 50 minutes."
+},
+{
+"questionText": "While googling Clark's poem, Bepo also spotted Abimbola Adelakun's novel Under the Brown Rusted Roofs and hoped to read it later.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "c3g7q1",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_t9s2.mp4",
+"videoTitle": "The Master Carver's Lasting Legacy",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Which class won Principal Bepo's farewell debate at Stardom Schools?",
+"options": [
+"SS 1",
+"SS 2",
+"SS 3",
+"JSS 3"
+],
+"correctAnswerIndex": 2,
+"explanation": "Watching SS 3 win his farewell debate filled Bepo with quiet pride and fulfillment."
+},
+{
+"questionText": "What name of the master carver did Bepo invoke to describe how his teaching legacy would endure?",
+"options": [
+"Oloja",
+"Onirese",
+"Oduduwa",
+"Akinla"
+],
+"correctAnswerIndex": 1,
+"explanation": "Bepo quoted the saying that even when Onirese the master carver bows out, his carvings live on."
+}
+]
+}
+]
+},
+{
+"videoId": "w1k4j9",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_h5p7.mp4",
+"videoTitle": "Three Badagry Trips in a Decade",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How many times had Stardom Schools visited Badagry over the span of ten years?",
+"options": [
+"Once",
+"Twice",
+"Three times",
+"Five times"
+],
+"correctAnswerIndex": 2,
+"explanation": "Stardom visited Badagry three times in ten years for staff retreats and JSS 1 excursions."
+},
+{
+"questionText": "Stardom's teachers' retreats in Badagry were hosted at Whispering Palms.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "b9s2y5",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/ibidun_k8v4.mp4",
+"videoTitle": "Wine and Cash for WASSCE Excellence",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How much cash bonus did Stardom management award teachers for distinctions in the WASSCE celebrations?",
+"options": [
+"N10,000",
+"N20,000",
+"N30,000",
+"N50,000"
+],
+"correctAnswerIndex": 2,
+"explanation": "Management gave wine, N20,000 to SSS 3 teachers, and N30,000 for distinctions after over 90% WASSCE success."
+},
+{
+"questionText": "Stardom Schools celebrated achieving over 90 percent WASSCE success by surprising staff with wine and cash rewards.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "r4n6e8",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_d3q1.mp4",
+"videoTitle": "Crucifix Oath, Harsh Scorn",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What religious item did Bepo touch while swearing he never told parents about Beesway's name error?",
+"options": [
+"A Bible",
+"His crucifix",
+"A rosary",
+"A prayer book"
+],
+"correctAnswerIndex": 1,
+"explanation": "Bepo touched his crucifix to swear his innocence, yet Mr. Egi still scorned him harshly."
+},
+{
+"questionText": "What denomination did Bepo originally belong to and return to after his wife Seri moved to the UK?",
+"options": [
+"Anglican",
+"Catholic",
+"Baptist",
+"Methodist"
+],
+"correctAnswerIndex": 1,
+"explanation": "Bepo was originally Catholic, joined Seri's Pentecostal church, and returned to Catholicism when she left."
+}
+]
+}
+]
+},
+{
+"videoId": "n3m7z2",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/audu_f6w9.mp4",
+"videoTitle": "My Turn at the Cooperative!",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What did Mr. Audu insist was his real priority next week instead of 'borrowing a leaf'?",
+"options": [
+"Borrowing a textbook",
+"Borrowing money from the cooperative",
+"Applying for a UK visa",
+"Buying Bepo's car"
+],
+"correctAnswerIndex": 1,
+"explanation": "Audu jokingly told Oyelana and colleagues it was his turn to borrow from the cooperative next week."
+}
+]
+}
+]
+},
+{
+"videoId": "k7v1p4",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_g2x5.mp4",
+"videoTitle": "Diplomacy in British Classrooms",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What shocking insult did a student reportedly hurl at a Nigerian teacher in the UK in the story Bepo read?",
+"options": [
+"'Go back to Africa!'",
+"'Are you an idiot?'",
+"'You can't teach!'",
+"'Shut up!'"
+],
+"correctAnswerIndex": 1,
+"explanation": "Bepo read of a UK student asking a Nigerian teacher, 'Are you an idiot?'"
+},
+{
+"questionText": "Despite finding the remark uncouth, Bepo believed a skilled, composed teacher could handle such classroom disrespect diplomatically.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "e2f8t6",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/audu_n4b3.mp4",
+"videoTitle": "Seven Cows for Any Visa",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How many cows did Mr. Audu boast he would slaughter if he ever got a visa—even to Afghanistan?",
+"options": [
+"Two cows",
+"Five cows",
+"Seven cows",
+"Ten cows"
+],
+"correctAnswerIndex": 2,
+"explanation": "Teasing Bepo's tears, Audu boasted he'd slaughter seven whole cows even for an Afghanistan visa."
+}
+]
+}
+]
+},
+{
+"videoId": "v6c3h9",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/guta_j7m1.mp4",
+"videoTitle": "'Ade as Well as Jide Comes'",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Which grammatical sentence in Nicholas's notebook caused Mr. Guta to demand Mr. Fafore's dismissal?",
+"options": [
+"'Ade and Jide comes'",
+"'Ade as well as Jide comes'",
+"'Neither Ade nor Jide come'",
+"'Ade with Jide are here'"
+],
+"correctAnswerIndex": 1,
+"explanation": "Mr. Guta wrongly thought 'Ade as well as Jide comes' was ungrammatical and demanded Fafore's sack."
+},
+{
+"questionText": "In English grammar, 'as well as' does not form a plural compound subject, so the singular verb 'comes' agrees with 'Ade.'",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "q5x9d1",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/akindele_s8r4.mp4",
+"videoTitle": "Dollars Per Second, Work Per Second",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How did Akindele sum up the relentless work culture awaiting Nigerian migrants in America?",
+"options": [
+"'Easy money, soft life'",
+"'You earn dollars per second, and work per second'",
+"'Degrees guarantee comfort'",
+"'Only youths struggle'"
+],
+"correctAnswerIndex": 1,
+"explanation": "Akindele warned there are no easy jobs in America—you earn dollars per second and work per second."
+}
+]
+}
+]
+},
+{
+"videoId": "p7w2l4",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/sola_k3z6.mp4",
+"videoTitle": "Two Hundred Pounds a Day",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How much was Sola earning daily in the UK after holding three jobs within six months?",
+"options": [
+"£50 daily",
+"£100 daily",
+"£200 daily",
+"£400 daily"
+],
+"correctAnswerIndex": 2,
+"explanation": "After three jobs in six months, Sola was earning two hundred pounds daily in the UK."
+},
+{
+"questionText": "What impressive UK healthcare experience brought Sola to tears of joy?",
+"options": [
+"Free dental surgery for herself",
+"Fast emergency care and birthday gifts for her asthmatic daughter Betty",
+"Free maternity care",
+"Her husband's quick recovery"
+],
+"correctAnswerIndex": 1,
+"explanation": "Two ambulances arrived in under five minutes for 3-year-old Betty, and hospital staff showered her with birthday gifts."
+}
+]
+}
+]
+},
+{
+"videoId": "h8b4r2",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/ogunwale_t5c9.mp4",
+"videoTitle": "Driving Bepo to the Airport",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Who accompanied Mr. Ogunwale when he personally drove Principal Bepo to the airport?",
+"options": [
+"His wife and son",
+"His grandchildren Jide and Kemi",
+"Mr. Audu and Mrs. Apeh",
+"Bepo's brother"
+],
+"correctAnswerIndex": 1,
+"explanation": "Mr. Ogunwale drove Bepo to the airport with his grandchildren, Jide and seven-year-old Kemi."
+},
+{
+"questionText": "Unlike many Lagos landlords feared as 'land gods,' Mr. Ogunwale treated Bepo warmly like family.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "g2t6n5",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/jeremi_v1p8.mp4",
+"videoTitle": "The Pathfinder Bargain",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What role did Mr. Jeremi Amos hold at Stardom Schools?",
+"options": [
+"Physics Teacher",
+"School Accountant",
+"Head of Security",
+"Fine Arts Teacher"
+],
+"correctAnswerIndex": 1,
+"explanation": "Mr. Jeremi Amos was the school accountant at Stardom Schools."
+},
+{
+"questionText": "For how much did Principal Bepo sell his Pathfinder SUV to Mr. Amos before leaving for London?",
+"options": [
+"N1.5 million",
+"N2.5 million",
+"N3.0 million",
+"N4.0 million"
+],
+"correctAnswerIndex": 0,
+"explanation": "Bepo generously sold his Pathfinder SUV to Mr. Amos for just N1.5 million."
+}
+]
+}
+]
+},
+{
+"videoId": "t9y3m7",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/bepo_w4f2.mp4",
+"videoTitle": "Blackout at 2:30 AM in Ojikutu",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "At what time did Bepo lie awake in the Beesway Staff Quarters before the floodlights suddenly went off?",
+"options": [
+"12:00 am",
+"2:30 am",
+"4:00 am",
+"11:00 pm"
+],
+"correctAnswerIndex": 1,
+"explanation": "Unable to sleep at 2:30 am in Ojikutu, Bepo walked to his fridge and saw all school floodlights go off."
+},
+{
+"questionText": "What terrifying threat did one of the men burying the cow alive make when Bepo caught them?",
+"options": [
+"To sack him at dawn",
+"To bury him alive too",
+"To burn his room",
+"To report him to police"
+],
+"correctAnswerIndex": 1,
+"explanation": "Caught burying a cow alive on the premises, one of the men threatened to bury Bepo too."
+}
+]
+}
+]
+},
+{
+"videoId": "d5k8s1",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/audu_q6h3.mp4",
+"videoTitle": "Adopt Me as Husband!",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What outrageous threat did Mr. Audu jokingly make in the staffroom if Bepo refused to join his wife in London?",
+"options": [
+"To resign from Stardom",
+"To beg Bepo's wife to adopt him as husband",
+"To take Bepo's UK teaching job",
+"To move to Canada"
+],
+"correctAnswerIndex": 1,
+"explanation": "Audu hilariously threatened to fly to London and beg Seri to adopt him as her husband."
+}
+]
+}
+]
+},
+{
+"videoId": "f1z4v9",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/grace_x7d2.mp4",
+"videoTitle": "The Shocking Return of Principoo",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What suddenly transformed the gloomy morning assembly right after Bepo's departure?",
+"options": [
+"A surprise holiday",
+"Shouts of 'Principoo!' as Bepo walked through the gate",
+"A gift from the MD",
+"An excursion announcement"
+],
+"correctAnswerIndex": 1,
+"explanation": "The low mood instantly vanished when 'Principoo!' echoed from the gate and Bepo appeared."
+},
+{
+"questionText": "Principal Bepo's unexpected return at the end of the story became the ultimate twist for the Stardom community.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "m8j2c6",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/obong_b5n4.mp4",
+"videoTitle": "Even the MD's Cousin Wasn't Spared",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What subject did Mr. Obong Ukaku teach at Stardom Schools?",
+"options": [
+"Physics",
+"Chemistry",
+"Geography",
+"Mathematics"
+],
+"correctAnswerIndex": 1,
+"explanation": "Mr. Obong Ukaku was the Chemistry teacher who got chills over two students' D grades."
+},
+{
+"questionText": "Who was dismissed the previous year under Stardom's zero-tolerance policy for F9 grades?",
+"options": [
+"The VP's brother",
+"The MD's cousin",
+"A former principal",
+"The accountant's wife"
+],
+"correctAnswerIndex": 1,
+"explanation": "Stardom's F9 dismissal rule was so strict that even the MD's own cousin wasn't spared."
+}
+]
+}
+]
+},
+{
+"videoId": "s4p9w3",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/mary_e8k1.mp4",
+"videoTitle": "Sleepless Night in GRA",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "In which Lagos neighbourhood did Mrs. Mary Ladele and her family live?",
+"options": [
+"Ifo",
+"GRA, Lagos",
+"Ojikutu",
+"Ikorodu"
+],
+"correctAnswerIndex": 1,
+"explanation": "The Ladeles lived in GRA, Lagos, where Bibi's nightmares kept the whole family awake."
+},
+{
+"questionText": "How many times did Bibi wake up dreaming and crying out about Mr. Wala that night?",
+"options": [
+"Once",
+"Twice",
+"Four times",
+"Five times"
+],
+"correctAnswerIndex": 1,
+"explanation": "Twice Mrs. Ladele petted Bibi back to sleep, and twice the girl dreamt crying out about Mr. Wala."
+}
+]
+}
+]
+},
+{
+"videoId": "z6r1h5",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/ignatius_m3t7.mp4",
+"videoTitle": "The Midnight Call for Help",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How old was Favour, Mrs. Ignatius's daughter at Stardom Schools, when the DNA crisis struck?",
+"options": [
+"12 years old",
+"15 years old",
+"17 years old",
+"18 years old"
+],
+"correctAnswerIndex": 1,
+"explanation": "Favour was a 15-year-old SS 2 student at Stardom when the visa DNA test shattered her parents' marriage."
+},
+{
+"questionText": "Mrs. Ignatius called Principal Bepo near midnight in desperation after her husband Ibe walked out of the house.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "a3l7x8",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/ope_c9g2.mp4",
+"videoTitle": "Silence Broken by Wisdom",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "Besides teaching Physics at Stardom Schools, what other role did Mr. Ope Wande hold?",
+"options": [
+"School Counsellor",
+"Pastor",
+"Sports Director",
+"Union Leader"
+],
+"correctAnswerIndex": 1,
+"explanation": "Mr. Ope Wande was both Stardom's Physics teacher and a pastor."
+},
+{
+"questionText": "What did Mr. Ope Wande advise the MD to do when Bepo remained silent despite promised confidentiality?",
+"options": [
+"Call a doctor",
+"Urgently call Bepo's wife",
+"Send him on leave",
+"Summon the police"
+],
+"correctAnswerIndex": 1,
+"explanation": "When Bepo refused to speak, Wande advised the MD to call Bepo's wife and later escorted Bepo home."
+}
+]
+}
+]
+},
+{
+"videoId": "y7n4q2",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/jombo_p6v5.mp4",
+"videoTitle": "Exposing the Secret Staff Car Park",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "How many fenced plots of land did the MD inspect with Jombo when she discovered the secret staff car park?",
+"options": [
+"One plot",
+"Two plots",
+"Three plots",
+"Five plots"
+],
+"correctAnswerIndex": 2,
+"explanation": "Jombo escorted the MD to inspect Stardom's fenced three plots of land, exposing hidden staff vehicles."
+},
+{
+"questionText": "Seeing staff cars and commercial buses parked on school land triggered the board's crackdown on the staff cooperative.",
+"options": null,
+"correctAnswerIndex": null,
+"explanation": "This is a display‑only fact – no answer required."
+}
+]
+}
+]
+},
+{
+"videoId": "j9b5e4",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/ose_r2k8.mp4",
+"videoTitle": "Faster Than Light: Fafoo Packs Up",
+"aspectRatio": "9:16",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What subject did Mrs. Ose teach at Stardom Schools?",
+"options": [
+"Yoruba Language",
+"Igbo Language",
+"English Language",
+"Fine Arts"
+],
+"correctAnswerIndex": 1,
+"explanation": "Mrs. Ose was Stardom's Igbo Language teacher who affectionately called Mr. Fafore 'Fafoo.'"
+},
+{
+"questionText": "How did Mr. Fafore respond when Mrs. Ose asked him what had happened?",
+"options": [
+"He blamed Mr. Guta",
+"He silently packed his desk, totally clueless",
+"He shouted at the MD",
+"He laughed it off"
+],
+"correctAnswerIndex": 1,
+"explanation": "Completely stunned by the sudden dismissal, Fafore simply packed his desk without knowing why."
+}
+]
+}
+]
+},
+{
+"videoId": "u6d3f1",
+"videoUrl": "https://raw.githubusercontent.com/Lordy2p/teza/main/tosh_h8w9.mp4",
+"videoTitle": "Tosh's Lyrical Riposte to Banky",
+"aspectRatio": "16:9",
+"questionOverlayUIFormat": "terminalOverlay",
+"questions": [
+{
+"timestamp": null,
+"items": [
+{
+"questionText": "What student leadership position was Tosh contesting for during the manifesto event?",
+"options": [
+"Head Boy",
+"Chapel Prefect",
+"Social Prefect",
+"Games Prefect"
+],
+"correctAnswerIndex": 2,
+"explanation": "Tosh was contesting for Social Prefect when he delivered his musical riposte to Banky."
+},
+{
+"questionText": "Which fellow contestant's remark provoked Tosh's lyrical comeback?",
+"options": [
+"Ikenna",
+"Banky",
+"Angel",
+"Jide"
+],
+"correctAnswerIndex": 1,
+"explanation": "Tosh aimed his rhyming comeback directly at his rival contestant, Banky."
+}
+]
+}
+]
+}
+]
+}
