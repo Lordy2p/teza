@@ -1,0 +1,1678 @@
+{
+"quizTitle": "Wounds to Wings_001",
+"totalDurationSeconds": 1672,
+"questions": [
+{
+"id": 1,
+"question": "What specific academic achievement was the planned trip to the zoo meant to celebrate?",
+"options": [
+"Earning a full scholarship to study medicine at a prestigious university",
+"Topping his graduating class with distinctions in all seven science subjects",
+"Scoring eight 'A's and one 'B' across nine subjects in his WAEC examinations",
+"Winning a national essay competition that fulfilled a promise to his father"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 2,
+"question": "On what day and time did Ade's father suffer the sudden seizure behind the wheel?",
+"options": [
+"Monday morning",
+"Saturday morning",
+"Friday evening",
+"Sunday afternoon"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 3,
+"question": "How did Uncle Deji react the moment Ade's father began fumbling at the steering wheel?",
+"options": [
+"He pulled the emergency handbrake and flagged down a passing ambulance",
+"He leaned across to press the brake pedal while calling the emergency unit on his phone",
+"He instructed Ade to steady his father from the back seat while he guided the car into a clinic",
+"He grabbed the steering wheel, parked the car, switched seats, and sped to the nearest hospital"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 4,
+"question": "Which two emergency interventions did the nurses attempt on Ade's father at the Accident and Emergency Unit?",
+"options": [
+"Administering an adrenaline injection and placing him on an oxygen ventilator",
+"Applying defibrillator paddles and clearing his airway with a suction tube",
+"Stabilizing his neck on a stretcher and initiating an intravenous fluid drip",
+"Performing an abdominal upthrust from behind and administering cardiopulmonary resuscitation"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 5,
+"question": "While waiting outside the hospital ward, why did Ade repeatedly try to push away his inner doubts about his father's survival?",
+"options": [
+"He feared Uncle Deji would scold him for showing weakness in public",
+"He felt as though entertaining those thoughts alone could cause the dreaded outcome to happen",
+"A nurse had warned him that negative emotions would distress his father",
+"He wanted to remain composed enough to remember the medical steps being taken"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 6,
+"question": "Before Uncle Deji even spoke in the waiting room, what led Ade to suspect something had gone terribly wrong?",
+"options": [
+"It was too early for a break with no sign of recovery, and Uncle Deji should have remained closer to the medical team",
+"A doctor had already walked past the doorway shaking his head in silence",
+"Uncle Deji returned carrying his father's personal belongings from the emergency ward",
+"The shouting and hurried footsteps inside the ward had abruptly stopped"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 7,
+"question": "In Ade's father's parable about Agbara and Ara, what do the blocks and a single piece of a block represent?",
+"options": [
+"Financial wealth and the daily savings required to sustain it",
+"Life's unexpected crises and the resilience needed to endure them",
+"Personal goals and the simplest unit into which they can be broken down",
+"Family obligations and the individual sacrifices owed to one's relatives"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 8,
+"question": "Why did Ade's father credit Ara—rather than Agbara—with demonstrating genuine hard work?",
+"options": [
+"Ara negotiated better terms with the consultant before beginning the task",
+"Ara moved one block each day, sacrificing distractions like partying, gists, and time with friends to finish",
+"Ara recruited others to share the workload instead of attempting it alone",
+"Ara carried heavier loads over a shorter distance without complaining"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 9,
+"question": "According to Ade's father, how is true hard work distinguished from self-sabotage?",
+"options": [
+"It requires exhausting one's physical limits to prove commitment to observers",
+"It depends on avoiding risks until guaranteed compensation is secured",
+"It focuses on completing multiple major tasks simultaneously to save time",
+"It means doing the right thing at the right time, regardless of what it costs"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 10,
+"question": "What earlier bereavement from Ade's own childhood resurfaces in his mind much later while watching Simi grieve over her mother?",
+"options": [
+"His mother passed away shortly after giving birth to him",
+"His younger sibling died during an illness before he finished secondary school",
+"His grandmother raised him until she collapsed before his WAEC exams",
+"His mother left the family following a bitter dispute with Uncle Deji"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 11,
+"question": "What sobering realization is constantly reawakened in Ade whenever he recalls Uncle Deji shouting "'HE'S CHOKING, PLEASE!'" at the hospital?",
+"options": [
+"The fragility of extended family loyalties during a crisis",
+"The mortality of life",
+"The inadequacy of emergency healthcare facilities",
+"The unpredictability of long-distance road travel"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 12,
+"question": "Which sensory details capture the peaceful mood of the morning drive just before Ade's father suffered his seizure?",
+"options": [
+"Birds chirping over the open highway and a cool breeze blowing through the windows",
+"Soft gospel music playing on the car radio while the early sun warmed the dashboard",
+"Children laughing along the roadside as market stalls opened for Monday trade",
+"The road stretching ahead, serenaded by the drone of the engine and the tyres humming along the road"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 13,
+"question": "What exact physical symptoms first signaled that Ade's father was suffering a seizure behind the steering wheel?",
+"options": [
+"His eyes widened, his lips parted in a ragged gasp, and his face stretched taut with rigid muscles as though trying to scream without sound",
+"His head slumped suddenly against the window while his foot pressed down uncontrollably on the accelerator",
+"His shoulders shook violently, foam appeared at the corners of his mouth, and he called out Uncle Deji's name",
+"His hands locked stiffly at the top of the wheel while his eyes rolled upward and his breathing ceased altogether"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 14,
+"question": "How did Ade's father react from the stretcher when Ade cried out, "'Daddy, you are not dying!'"?",
+"options": [
+"He lifted a trembling hand to squeeze Ade's wrist before losing consciousness",
+"He nodded faintly and whispered a brief prayer for Ade's future",
+"He stared back with pale, panicked eyes streaming tears, visibly longing to speak yet unable to utter a word",
+"He turned his face weakly toward Uncle Deji as though entrusting Ade to his care"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 15,
+"question": "While waiting anxiously outside the emergency ward, what impossible thought crossed Ade's mind out of desperate need for his father?",
+"options": [
+"Asking the doctors to transfer his father to a private clinic immediately",
+"Wishing he could undo the WAEC celebration so they had never left home",
+"Hoping he could trade his academic success for a second chance at the morning",
+"Wishing he could share his own breath with his father to restore his life"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 16,
+"question": "According to Ade's observation inside the Accident and Emergency Unit, what psychological effect can seeing fear on the faces of medical professionals produce in bystanders?",
+"options": [
+"It can evoke a sense of numbness in those concerned",
+"It can provoke panic and anger toward the hospital administration",
+"It can inspire relatives to pray louder and stay physically closer to the patient",
+"It can create false confusion about whether the nurses are properly trained"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 17,
+"question": "Which involuntary physical cues revealed Uncle Deji's overwhelming terror as he stood watching the doctors and nurses treat Ade's father?",
+"options": [
+"Pacing frantically across the corridor while wiping sweat from his forehead",
+"Trembling hands, fingers clenched into impotent fists at his sides, and rapid, shallow breathing",
+"Covering his face with both palms while murmuring prayers under his breath",
+"Leaning heavily against the ward wall with his knees buckling beneath him"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 18,
+"question": "Who besides Ade actively questioned and challenged Ade's father during the parable of Agbara and Ara?",
+"options": [
+"Simi, who wondered whether the consultant had been unfair to Agbara",
+"Jerry, who asked what happened to the blocks and frowned that Agbara went unpaid despite working hard",
+"David, who argued that carrying five blocks at once showed superior physical courage",
+"Uncle Deji, who remarked that both men should have demanded half their pay upfront"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 19,
+"question": "In the block-carrying parable, why did Agbara fail to get paid even though he hauled five blocks simultaneously?",
+"options": [
+"Two of the blocks shattered along the path before he could deliver them",
+"The consultant penalized him for violating the daily quota rule",
+"By the time Agbara finally arrived, the consultant had already left",
+"Ara had already claimed the full contract sum earlier that afternoon"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 20,
+"question": "What immediate physical sensations hit Ade the moment Uncle Deji whispered, "'The doctors tried. They could not save him'"?",
+"options": [
+"He froze speechless as his ears itched and a cold shiver ran down his spine, jolting him out of his reverie",
+"His vision darkened instantly and he collapsed onto the waiting-room bench sobbing",
+"His chest tightened painfully and he bolted out of the hospital doors into the parking lot",
+"His hands began trembling uncontrollably while he repeatedly demanded to see the doctor himself"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 21,
+"question": "What is the exact title of Chapter One, which recounts the abrupt collapse of Ade's celebratory outing?",
+"options": [
+"Shadows of Mortality",
+"The Road to the Zoo",
+"Reality Check",
+"A Sudden Silence"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 22,
+"question": "How does Ade succinctly capture the bitter verbal irony at the heart of his father's Monday morning gift?",
+"options": [
+"It was meant as his father's reward for making him proud, yet it ended up making him fatherless",
+"It was planned to celebrate his independence, yet it left him entirely dependent on strangers",
+"It was designed to showcase his father's wealth, yet it stripped the household of its savings",
+"It was scheduled to bring the extended family closer, yet it caused his relatives to abandon him"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 23,
+"question": "Why was Uncle Deji able to prevent an immediate crash the instant Ade's father began fumbling at the steering wheel?",
+"options": [
+"He had already taken over driving earlier on the highway due to heavy traffic",
+"Ade shouted a warning from the front passenger seat before the car drifted off the road",
+"The car had slowed down at a roundabout right outside the hospital entrance",
+"He was sitting beside Ade's father and noticed early enough to grab the steering wheel"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 24,
+"question": "Which literary device is illustrated in Ade's description of "the tyres screeching in protest" as the car swerved?",
+"options": [
+"Hyperbole exaggerating the speed at which the vehicle was travelling",
+"Personification attributing human resistance to the vehicle's tyres",
+"Metaphor equating the car's engine with a grieving human voice",
+"Onomatopoeia imitating the sirens of the approaching hospital unit"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 25,
+"question": "What happened to Ade's father's seizure while Uncle Deji sped toward the nearest hospital with focused force?",
+"options": [
+"It intensified sharply until they reached the emergency room doors",
+"It gradually stopped during the drive",
+"It subsided briefly before returning twice as violently at the hospital gate",
+"It ceased only after a nurse administered cardiopulmonary resuscitation"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 26,
+"question": "Outside the emergency ward, what two outward measures did Ade take to mask his private doubts about his father's survival?",
+"options": [
+"He tried to put up a bold front and prophesied aloud",
+"He paced briskly along the corridor and recited hymns from memory",
+"He gripped Uncle Deji's hand tightly and questioned every passing doctor",
+"He forced a calm smile and assured the nurses that his father was strong"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 27,
+"question": "Despite the hospital staff's coordinated teamwork, what subtle cues on the two attending nurses signaled to Ade how desperate the situation was?",
+"options": [
+"Both nurses avoided making eye contact with Uncle Deji and spoke only in hushed whispers",
+"One nurse dropped her stethoscope while the other repeatedly checked her wristwatch",
+"Both nurses hesitated before touching the stretcher and called loudly for senior consultants",
+"The nurse performing the upthrust above his navel had quivering hands, and the CPR nurse's facial expression showed her effort was virtually helpless"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 28,
+"question": "Structurally, why does the narrative on Page 5 cut abruptly from a nurse saying "'He will be fine'" to a conversation with Ade's father and Jerry about Agbara and Ara?",
+"options": [
+"It flashes forward to an unrelated lesson Ade later teaches his own younger brother",
+"It reveals that Ade's father momentarily recovered consciousness to tell one last parable",
+"It captures a reverie or flashback playing in Ade's mind while waiting, from which Uncle Deji's fatal news later jolts him",
+"It introduces a parallel subplot taking place simultaneously at Ade's former secondary school"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 29,
+"question": "How did Uncle Deji physically approach and speak to Ade in the waiting room when delivering the devastating news about his father?",
+"options": [
+"He placed one arm on Ade's shoulder, stared into his eyes through clouded eyes, and whispered in a trembling voice",
+"He knelt beside Ade's chair, gripped both of his wrists, and spoke loudly to hold back his own sobs",
+"He stood rigidly by the doorway with his arms folded and cleared his throat before breaking the silence",
+"He sat silently beside Ade for several minutes before handing him a doctor's written report"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 30,
+"question": "Which combination of income sources enabled Mrs Deji to out-earn her husband and dominate the household?",
+"options": [
+"Her career as a lawyer and her drink business",
+"Her real estate investments and a catering enterprise",
+"Her senior hospital position and an imported fabric trade",
+"Her work as a magistrate and shares in a conglomerate"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 31,
+"question": "During an uncontrolled argument with Uncle Deji, what percentage of the children's previous school fees did Mrs Deji claim he had contributed?",
+"options": [
+"Fifteen percent",
+"Twenty-five percent",
+"Thirty percent",
+"Forty percent"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 32,
+"question": "Immediately after accidentally walking out into the tail end of Uncle and Mrs Deji's heated argument, why did Ade feel a measure of relief?",
+"options": [
+"Mrs Deji quickly apologized to her husband in Ade's presence",
+"Simi was not at home to witness the embarrassing scene",
+"Uncle Deji redirected the conversation toward Ade's university admission",
+"David intervened to calm his mother down before things escalated further"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 33,
+"question": "How long did Ade remain stuck at home washing plates and cleaning before Mr and Mrs Deji called him into the dining room one Saturday morning?",
+"options": [
+"Three months",
+"Six months",
+"Nine months",
+"One year"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 34,
+"question": "What core principle was illustrated by the artwork of the fearless hunter that Ade closely examined?",
+"options": [
+"Physical strength always triumphs when paired with patience",
+"Leadership requires delegating danger to those with specialized training",
+"Having reasons that are greater than one's reality",
+"Victory is sweeter when achieved without help from one's community"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 35,
+"question": "In the tale of the strange wolf terrorizing the village farmers, how did the villagers respond to the earlier hunters who returned wounded and defeated?",
+"options": [
+"They banished the defeated hunters for failing the king's decree",
+"They pitied them and shared their stored farm produce with them as compensation",
+"They mocked them and refused to allow them back into the village square",
+"They pooled funds to hire mercenaries from a neighbouring kingdom"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 36,
+"question": "What pivotal shift in mindset enabled the fearless hunter to defeat the wolf on his second attempt?",
+"options": [
+"Recognizing that the pain would be his alone while the solution would bring peace and joy to many souls—and to him in old age",
+"Realizing the king would reward him with vast farmlands and status if he succeeded",
+"Studying the wolf's nocturnal habits so he could ambush it without suffering injury",
+"Deciding to retaliate after the wolf destroyed his own family's grain storage"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 37,
+"question": "What missing personal item prompted Mrs Deji to demand that everyone bring out their bags for inspection?",
+"options": [
+"Her diamond wristwatch",
+"Her pearl necklace",
+"Her silver wedding band",
+"Her golden bracelet"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 38,
+"question": "What "evidence" did Mrs Deji cite in tears to convince Uncle Deji that Ade was corrupting their children behind their backs?",
+"options": [
+"A handwritten note she claimed was tucked beside the wrapped paper",
+"Ade's refusal to open his bag until Uncle Deji left the dining table",
+"The fact that David immediately recognized the spilled white powder as cocaine",
+"Reports from neighbours who had seen Ade speaking with strangers near the gate"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 39,
+"question": "Why did Mrs Deji snatch the telephone out of Uncle Deji's hands when he threatened to summon the NDLEA?",
+"options": [
+"She doubted the white substance was actually an illegal drug",
+"She feared an arrest at the house would ruin her reputation as a lawyer",
+"She claimed involving the NDLEA might be brutal and urged sending Ade away instead",
+"She wanted to question David privately before involving law enforcement"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 40,
+"question": "How is Uncle Deji's professional life described in comparison with his wife's commanding financial position?",
+"options": [
+"He worked as a retired civil servant relying largely on rental income",
+"He managed a local transport depot that struggled to break even",
+"He served as a junior accountant in a firm owned by Mrs Deji's family",
+"He was a small-profile businessman who travelled frequently for business meetings"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 41,
+"question": "How did Mrs Deji physically behave the moment she heard Ade step out of his room during her explosive argument with Uncle Deji?",
+"options": [
+"She raised her voice further and ordered Ade to return immediately to the kitchen",
+"She slowly dropped the hand she had pointed at her husband, perspired in barely contained anger, and walked briskly into her room",
+"She burst into tears and appealed to Ade to confirm how hard she worked for the household",
+"She sat down abruptly at the dining table and pretended to be reviewing legal files"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 42,
+"question": "When Mr and Mrs Deji summoned Ade to the dining room after breakfast one Saturday, how did Ade's expectation contrast with Uncle Deji's opening remark?",
+"options": [
+"Ade feared he was about to be scolded over unfinished chores, whereas Uncle Deji offered to fund his university tuition",
+"Ade hoped to be invited on a business trip, whereas Uncle Deji asked him to begin tutoring Simi and David",
+"Ade anticipated a solution to his repeated requests to further his studies or find work, whereas Uncle Deji began by complimenting him as disciplined and hardworking",
+"Ade expected news about his late father's estate, whereas Uncle Deji announced plans to relocate the family"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 43,
+"question": "In the legend behind the fearless hunter's artwork, what crisis befell the village and who initiated the appeal to the hunters?",
+"options": [
+"A strange wolf drove farmers off their farmlands, triggering food shortages and starvation, prompting the king to implore village hunters for a solution",
+"A severe drought forced wild wolves into village granaries, leading the council of elders to offer gold to any hunter who intervened",
+"A pack of wolves blocked the trade road to neighbouring towns, causing the village farmers to pool their savings for a bounty",
+"A monstrous wolf injured the king's guards during a harvest festival, compelling the royal family to summon warriors from across the region"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 44,
+"question": "Which two groups within his community did the fearless hunter specifically resolve to protect in explaining why his reasons outweighed the wolf's fierceness?",
+"options": [
+"The brave hunters who had been humiliated and the king who had entrusted them with the mission",
+"The village farmers who lost their tools and the merchants whose stalls stood empty",
+"His own immediate household and the widowed mothers struggling to feed their infants",
+"The young, so they could feed well, and the old, so they could spend their little remaining time in peace rather than starvation"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 45,
+"question": "What was Uncle Deji's initial stance when Mrs Deji first insisted that everyone bring out their bags to be searched?",
+"options": [
+"He immediately backed her up and helped empty each bag onto the dining table",
+"He suspected David had misplaced the bracelet and questioned him privately first",
+"He advised her that searching the bags was unnecessary and told her simply to look carefully for the item, then stopped paying attention",
+"He insisted that only the household staff's belongings should be inspected"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 46,
+"question": "Where was Ade, and what was he doing, at the exact instant Mrs Deji exclaimed "'What!'" over the small wrapped paper?",
+"options": [
+"Standing nervously beside the dining table waiting for his bag to be cleared",
+"Back in the kitchen continuing his chores after having brought out his bag",
+"Helping Simi arrange her schoolbooks in the sitting room",
+"Sweeping the front porch while Uncle Deji finished his meal"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 47,
+"question": "Beyond the shock of seeing white powder pulled from his own bag, what two factors plunged Ade into despair and left him unable to defend himself effectively?",
+"options": [
+"The absence of Simi as a witness and the threat of losing his WAEC certificate",
+"David's hostile glare and the memory of his earlier argument with Mrs Deji",
+"His exhaustion from household chores and his inability to explain how his zipper had broken",
+"His awareness of Uncle Deji's uncontrollable temper in such matters and the complicating effect of Mrs Deji's tears"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 48,
+"question": "When Ade fell to his knees begging Uncle Deji to believe his innocence, what aspect of his personal history did he cite?",
+"options": [
+"That he did not take drugs and had not been brought up that way",
+"That he had never even seen cocaine before and did not know its street name",
+"That his late father had warned him never to keep bad company",
+"That he had never left the compound unsupervised in an entire year"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 49,
+"question": "After Uncle Deji stormed into his room, how did Mrs Deji respond when Ade crept close and wrapped his arms around her foot begging her to plead for him?",
+"options": [
+"She insisted she would not let him corrupt Simi and David, kicked his hand off her leg, ordered him to pack and leave before Uncle Deji returned, and warned him not to still be there when she came back",
+"She promised to calm Uncle Deji down only if Ade confessed where he had bought the powder",
+"She locked the front door behind him herself and handed him transport fare to find Mr Fredrick",
+"She told him to stay in the boys' quarters overnight until Uncle Deji's temper subsided"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 50,
+"question": "What is the exact title of Chapter Five, which opens with Ade being thrown out of his uncle's house?",
+"options": [
+"Shadows on the Road",
+"Lessons of the Street",
+"Through the Milestone",
+"Fragments of Family"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 51,
+"question": "Despite feeling the sharp pain of severed family ties under a scorching sun, what inner posture initially carried Ade down the busy street?",
+"options": [
+"Quiet bitterness toward everyone who passed him by",
+"Resilience rather than despair",
+"Detached indifference to where the road might lead",
+"Restless anger at his cousin David for escalating the accusation"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 52,
+"question": "Which specific warning from Uncle Deji kept replaying relentlessly in Ade's mind as tears pricked the corners of his eyes on the street?",
+"options": [
+""'You have disgraced your late father's memory!'"",
+""'Do not ever set foot in this compound again!'"",
+""'I should never have taken you into my home!'"",
+""'NDLEA people would be here right away!'""
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 53,
+"question": "How did the demeanour of the shopkeepers, cafe managers, and restaurateurs who rejected Ade's job pleas differ?",
+"options": [
+"Most turned him down with sympathy—some suggesting he try the next buildings down the street—while others delivered mechanical repetitions they had given hundreds before him",
+"Almost all dismissed him suspiciously because he carried a heavy travel bag into their premises",
+"Larger hotels promised to call him back within a week, while small restaurants slammed their doors without speaking",
+"Several offered him temporary shelter for the night even though none could pay a wage"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 54,
+"question": "Which combination of physical strains drained Ade's early resolve into desperation as evening closed in?",
+"options": [
+"A sudden rainstorm, blistered palms from his bag, and a throbbing headache",
+"Dehydration from the noon heat, a sprained ankle, and dizziness from crying",
+"Walking long miles for hours, aching legs, and an empty stomach",
+"Sleeplessness from the previous night, chest pains, and swollen feet"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 55,
+"question": "In Ade's philosophical reflection on enduring pain for future generations, what outcome did he decide would render all his suffering a complete waste?",
+"options": [
+"If he failed to secure a university degree before turning twenty-five",
+"If Uncle Deji and Mrs Deji never apologized for falsely accusing him",
+"If he allowed bitterness to prevent him from donating to the orphanage",
+"If any descendant born of his loins had to experience the same pain he had endured"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 56,
+"question": "When Ade told Jerry and his three associates about the circumstances of his expulsion, how did two of the associates react?",
+"options": [
+"One laughed dismissively at the mention of Uncle Deji, while another demanded to inspect Ade's bag",
+"The biggest man among the three repeated "'Bracelet?'" in shock, and another added "'And cocaine.'"",
+"The youngest associate apologized to Ade, while the tallest questioned whether David had planted the substance",
+"All three fell completely silent and exchanged uneasy glances across the dining table"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 57,
+"question": "Which personal belief from Ade's secondary school days did Jerry point out upon hearing how Ade had been cast out?",
+"options": [
+"That hard work always defeats betrayal in the end",
+"That family bonds are stronger than any temporary quarrel",
+"That everything happens for a purpose",
+"That silence is the wisest response to false accusations"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 58,
+"question": "While frozen in terror with a gun barrel pressed firmly against the back of his skull, how did Ade find a fleeting sense of calm?",
+"options": [
+"He slowly closed his eyes and inhaled deeply in the silence",
+"He recited his father's parable about the fearless hunter under his breath",
+"He fixed his eyes on the doorway and counted his pulse beats steadily",
+"He silently prayed for Uncle Deji to forgive him before he died"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 59,
+"question": "After the words "'Set him free. Let him go'" spurred him to sprint for miles into the night, what surprising physical realization dawned on Ade when he finally halted?",
+"options": [
+"He had dropped his portable phone and travel bag back inside Jerry's dining room",
+"Drenched in sweat and gasping, he realized he had been holding his breath for most of his escape",
+"His knees were bleeding from stumbling repeatedly along the unlit roadside",
+"He had run in a wide circle and ended up only blocks from Uncle Deji's street"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 60,
+"question": "Right after being expelled from his uncle's house, what deliberate action did Ade take as he reflected that life was the best teacher?",
+"options": [
+"He drafted a formal letter to Uncle Deji explaining his innocence",
+"He made jottings of the hard lessons he was experiencing",
+"He visited a local police station to file a report about the planted substance",
+"He returned to his former secondary school to ask for his WAEC certificate"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 61,
+"question": "What setback greeted Ade when he walked to Mr Fredrick's residence in search of assistance?",
+"options": [
+"A new family of strangers had rented the apartment through an agent and did not know Mr Fredrick",
+"Mr Fredrick had relocated abroad permanently for a medical fellowship",
+"The apartment building had been demolished for commercial redevelopment",
+"Mr Fredrick refused to let him inside after hearing rumours from Uncle Deji"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 62,
+"question": "While knocking on the doors of cafes, shops, hotels, and small restaurants, what labour-market reality wore Ade's determination down into desperation?",
+"options": [
+"Employers demanded university degrees even for entry-level kitchen work",
+"Business owners insisted on upfront guarantor fees he could not afford",
+"Most establishments had shut down due to an economic downturn in the city",
+"There were few job offers amid a large flood of applicants"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 63,
+"question": "In Ade's personal interpretation linking his expulsion to the orphanage, what did the maltreatment, the orphanage, and the bridge between them respectively symbolize?",
+"options": [
+"Fate, redemption, and forgiveness",
+"Process, purpose, and determination",
+"Sacrifice, destiny, and resilience",
+"Punishment, charity, and ambition"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 64,
+"question": "During his alarming confrontation with Jerry and his associates, what acute physical symptoms did Ade experience?",
+"options": [
+"Sudden blurred vision, ringing in his ears, and fainting spells",
+"Numbness in his fingertips, dry coughing, and uncontrollable chills",
+"Quivering, suspected tachycardia, a loud pounding pulse, and an aching abdomen",
+"Tightness in his throat, dizziness, and an inability to stand upright"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 65,
+"question": "Although Jerry sounded somewhat indifferent when Ade recounted his expulsion, what subtle expression betrayed his sympathy?",
+"options": [
+"He sighed heavily and placed a reassuring hand on Ade's shoulder",
+"He glanced away nervously and rubbed the back of his neck",
+"His eyes misted over briefly as he recalled their secondary school days",
+"A subtle crease formed between his brows and his lips curved gently downward"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 66,
+"question": "What two objects were displayed during the dining-table encounter with Jerry's three men that terrified Ade into trying to flee?",
+"options": [
+"A briefcase packed with neatly arranged bundles of cash and a pistol tucked into the most muscular man's waistband",
+"Several packets of white powder and a switchblade laid beside the briefcase",
+"A stack of forged passports and a rifle leaning against the dining wall",
+"Gold jewellery matching Mrs Deji's bracelet and a pair of handcuffs"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 67,
+"question": "How did Jerry behave while his men blocked the exit and pressed a gun against the back of Ade's skull?",
+"options": [
+"He paced the room angrily, demanding that Ade swear secrecy",
+"He remained seated and completely unmoved",
+"He stepped between Ade and the gunman to negotiate his release",
+"He laughed loudly and offered Ade a share of the money to join them"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 68,
+"question": "Which feature of the three-storey hotel where Ade stopped after escaping reminded him of the orphanage home?",
+"options": [
+"The white paint bordering the sprawling compound fences",
+"The blooming flowers adorning its exterior",
+"The small inset door built into its large black gate",
+"The quiet courtyard sheltered from the busy city streets"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 69,
+"question": "Where exactly did Ade take refuge outside the hotel, and what prevented him from falling asleep?",
+"options": [
+"Inside an unlocked security booth, kept awake by the flickering gate light",
+"Beneath a wooden bench in the flower garden, kept awake by hunger pangs",
+"Beside a parked delivery van, kept awake by the sound of approaching footsteps",
+"Behind the large pillar supporting the gate, haunted by the phantom sensation of the gun on his head"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 70,
+"question": "What broken commitment on Uncle Deji's part sharpened the sting of Ade's sudden expulsion from the house?",
+"options": [
+"His vow to sponsor Ade's medical school tuition immediately after WAEC",
+"His promise, upon taking Ade in after his father's death, to care for him like his own",
+"His assurance to Mrs Deji that Ade would never be blamed without a fair hearing",
+"His pledge to Ade's father on his deathbed to keep Ade away from street life"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 71,
+"question": "Upon realizing that not even his uncle would defend him over an allegation he knew nothing about, to whom did Ade favourably compare life's power as a teacher?",
+"options": [
+"A seasoned courtroom judge",
+"A village elder hardened by famine",
+"A strict secondary school principal",
+"A wise professor"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 72,
+"question": "Which vivid description captures Ade's mental disorientation and sense of urban alienation as he walked miles among rushing strangers?",
+"options": [
+"His heart raced ahead toward hope while his shadow faded beneath the streetlights",
+"His thoughts spun like dry leaves caught in afternoon traffic along the highway",
+"His feet carried him forward while his mind lagged behind, leaving him feeling invisible like a soul lost in the city's vastness",
+"His shoulders bent under the suitcase as though the crowded avenues were closing in around him"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 73,
+"question": "How did Ade intentionally compose himself right before stepping into shops, cafes, hotels, and small restaurants to ask for employment?",
+"options": [
+"He took a deep breath and opened their doors sounding confident",
+"He rehearsed a brief speech about his WAEC grades outside each window",
+"He waited until customers left so managers would hear his story privately",
+"He hid his travel bag behind the entrance before approaching the counter"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 74,
+"question": "In Ade's personal interpretation linking his suffering to the orphanage, what urgent generational duty did the orphanage symbolize to him?",
+"options": [
+"That he had generations to save, so giving up would be a disappointment",
+"That he was destined to build a chain of schools before turning thirty",
+"That he had to return to the orphanage immediately to seek shelter and mentorship",
+"That every orphan needed to sever ties with extended family in order to succeed"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 75,
+"question": "While walking down the busy street under a scorching sun after being cast out, what fatalistic thought crossed Ade's mind alongside his feeling of rejection?",
+"options": [
+"That his WAEC grades had brought misfortune upon everyone around him",
+"That he felt like a soul programmed to pass through all that",
+"That Mr Fredrick had probably warned his uncle against trusting him",
+"That the city itself was conspiring to drive him back into Uncle Deji's compound"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 76,
+"question": "Right before reaching for his bag to escape Jerry's dining room, what paradoxical sensation and oxymoronic phrase captured Ade's extreme dread?",
+"options": [
+"Feeling frozen in burning heat while trapped inside a "blinding darkness"",
+"Hearing shouting from a distant street while gripped by a "weightless panic"",
+"Sensing his lungs expand effortlessly amid a "crowded emptiness"",
+"Feeling as though his heart had stopped pounding while everything blurred, subdued by his "deafening silence""
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 77,
+"question": "When Ade saved his strength, reached for his bag, and hurried toward the entrance of Jerry's place, how did Jerry's associates physically halt him?",
+"options": [
+"The biggest man bolted the front door while another wrestled Ade's bag from his shoulder",
+"Two of the men blocked his path while a gun was pressed firmly against the back of his skull",
+"All three formed a semicircle around the dining table and ordered him to sit back down",
+"One associate tripped him near the threshold while Jerry stepped in front of the doorway"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 78,
+"question": "How did Ade describe the dramatic effect of the words "'Set him free. Let him go'" as they snapped him out of paralysis?",
+"options": [
+"Like a sudden thunderclap shattering the stillness of the dining room",
+"Like a distant echo of his late father's voice guiding him toward safety",
+"Like a lifeline and a mysterious force propelling him forward",
+"Like an unexpected truce signalling that Jerry still treasured their friendship"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 79,
+"question": "How did Ade come to know that Mr Dominic was actually the true murderer?",
+"options": [
+"He found a discarded vial of poison outside the hotel's main entrance",
+"Zani confided the details of the plot to him outside the courtroom",
+"He saw Mr Dominic picked up by a car at the hotel entrance that night and overheard them discussing it",
+"He recognized Mr Dominic's voice from a phone call made inside the hotel lobby"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 80,
+"question": "Why had the hotel's regular gatekeeper not been at his post on the night Mr Dominic was picked up?",
+"options": [
+"He had gone out, and Zani had volunteered to secure the gate on his behalf",
+"He had been reassigned to the inner reception desk by the hotel manager",
+"He had fallen asleep inside the compound after taking medication",
+"He had left early due to a family emergency and locked the main gate"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 81,
+"question": "On what device was the unintended audio recording of the incriminating conversation discovered?",
+"options": [
+"A mini tape recorder borrowed from the hotel reception",
+"A digital voice pen Ade used for his personal jottings",
+"The security guard's backup smartphone",
+"Ade's portable Nokia mobile phone"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 82,
+"question": "Why was the muffled voice recording deemed unusable as evidence in court?",
+"options": [
+"It had been recorded without a warrant and violated privacy statutes",
+"The file was corrupted and cut off before any names were mentioned",
+"It was unclear, exposing them to the risk of being sued for calumny",
+"The judge had already closed the evidence phase of the trial"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 83,
+"question": "What professional link tied Mrs Bunmi, Miss Clara, and Mr Dominic together?",
+"options": [
+"They were co-founders of a private hospital network",
+"They were all members and business partners in De-Classic Group, a diversified conglomerate",
+"They served together as senior partners in Barrister Jide's law firm",
+"They were trustees managing an orphanage and charitable foundation"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 84,
+"question": "What motive did Mr Dominic allege when he accused Mrs Bunmi of poisoning Miss Clara?",
+"options": [
+"Revenge over a personal betrayal involving a failed business loan",
+"Increasing her shares in the company and securing a larger portion of a newly won contract",
+"Preventing Miss Clara from exposing financial irregularities in De-Classic Group",
+"Taking sole leadership of the board before an upcoming merger"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 85,
+"question": "During the gathering following the verdict, what qualities did Barrister Jide highlight in praising Mrs Bunmi?",
+"options": [
+"Resilience, perseverance, hope, and integrity",
+"Legal acumen, humility, generosity, and patience",
+"Courage, diplomacy, loyalty, and forgiveness",
+"Discipline, composure, wisdom, and leadership"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 86,
+"question": "What Hausa expression of gratitude did Mr Nagoma utter upon celebrating the truth coming to light?",
+"options": [
+""Allah ya kiyaye"",
+""Sannu da aiki"",
+""Nagode sosai"",
+""Mun gode Allah""
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 87,
+"question": "Even though haunting terror kept sleep away while Ade hid outside the hotel gate, what natural element offered brief relief to his exhausted body?",
+"options": [
+"The cool night air, which felt like a balm to his weary soul",
+"A light midnight drizzle that washed the sweat from his forehead",
+"The fragrance of blooming flowers drifting across the compound wall",
+"The quiet stillness of the street once city traffic died down"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 88,
+"question": "In what public setting did Ade and the hotel gatekeeper converse when the gatekeeper suddenly remembered Zani volunteering to watch the gate?",
+"options": [
+"Inside the hotel lobby near the reception counter",
+"Along the street corner outside Mr Fredrick's former apartment",
+"In the waiting hall of a local police precinct",
+"Outside a courtroom, toward which the gatekeeper pointed his index finger"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 89,
+"question": "What sequence of nonverbal gestures did the hotel gatekeeper make while pausing to recall the night Mr Dominic had been picked up?",
+"options": [
+"He squinted up at the sky, scratched his chin, and snapped his fingers abruptly",
+"He crossed his arms tightly, leaned against the wall, and shook his head slowly",
+"He bowed his head to think and placed his finger across his lips before nodding while frowning",
+"He removed his cap, wiped his brow, and tapped his notebook repeatedly"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 90,
+"question": "After Ade voiced doubt that he had recorded Mr Dominic's conversation, how did the hotel gatekeeper actually uncover the muffled audio clip?",
+"options": [
+"He plugged Ade's phone into a laptop to recover recently deleted files",
+"He took Ade's Nokia phone, scrolled curiously through the saved voice records, and played them one after the other",
+"He asked Ade to dial his voicemail inbox where an accidental recording had been stored",
+"He checked the call-history log and played back an automatic call recording from that night"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 91,
+"question": "Alongside their shared membership and business partnership in De-Classic Group, what personal relationship linked Mrs Bunmi, Miss Clara, and Mr Dominic?",
+"options": [
+"They were cousins who inherited equal stakes in a family trust",
+"They were former university classmates from law school",
+"They were neighbours living on the same estate before launching the company",
+"They were friends, heightening the betrayal behind Mr Dominic's false accusation"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 92,
+"question": "Which recurring metaphor does Ade employ both immediately after his expulsion and later while reflecting on Uncle Deji at Mrs Bunmi's gathering?",
+"options": [
+"A fragile thread or fragile bond of family that was severed or cut",
+"A cracked mirror that can never reflect the same image twice",
+"A crumbling shelter swept away by an unexpected storm",
+"A rusted chain weighing down an innocent prisoner"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 93,
+"question": "What compelling thematic parallel links Ade's crisis at Uncle Deji's house with Mrs Bunmi's ordeal in the De-Classic Group case?",
+"options": [
+"Both characters fled to the same three-storey hotel on the night they were falsely accused",
+"Both cases were resolved solely through secret audio recordings played before a judge",
+"Both involve innocent people enduring severe consequences from fabricated criminal allegations initiated by people close to them",
+"Both episodes resulted in the accusers confessing publicly out of guilt before any legal action began"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 94,
+"question": "How did Ade describe Mr Dominic's build to the hotel security worker, and what did the worker remark about Mr Dominic's visits?",
+"options": [
+"Ade described him as slender with a deep voice, and the worker recalled seeing him check in just the week before",
+"Ade described him as short and stocky, and the worker said he had been banned from the premises months earlier",
+"Ade described him as frail and elderly, and the worker noted he always arrived in a chauffeur-driven van",
+"Ade gestured with his hands that he was tall and huge, and the worker remarked it had been a long time since Mr Dominic visited the hotel after the incident"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 95,
+"question": "What mistaken conclusion had the hotel gatekeeper originally drawn when he returned from going out on the night Zani volunteered to watch the gate?",
+"options": [
+"He thought Zani had left because of his lateness",
+"He assumed the hotel manager had reassigned Zani to the kitchen",
+"He believed Zani had fallen asleep inside the guardhouse and gone home early",
+"He suspected Zani had abandoned the gate after arguing with a guest"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 96,
+"question": "Why did Ade's smile reflect a blend of both happiness and surprise when the hotel gatekeeper stumbled upon the muffled voice recording?",
+"options": [
+"He thought the audio file had been erased when his phone battery died during his escape",
+"He had believed the gatekeeper was actually Mr Dominic's accomplice until that moment",
+"He had not saved the clip deliberately and could not even remember turning on the recorder",
+"He had expected to hear Jerry's voice on the file rather than Mr Dominic's"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 97,
+"question": "How did Mr Dominic's account of Miss Clara's death twist the aftermath of the De-Classic Group business meeting?",
+"options": [
+"He claimed Miss Clara collapsed right at the conference table immediately after drinking tea served by Mrs Bunmi",
+"Although they ended the meeting in good health, he later phoned Mrs Bunmi claiming Miss Clara reacted strangely to the drinks, he drove her to the hospital where she was dead on arrival, and a doctor confirmed poisoning",
+"He testified that Mrs Bunmi visited Miss Clara's apartment that evening and left behind a contaminated bottle of wine",
+"He alleged that Miss Clara confided in him at the hotel bar that Mrs Bunmi had threatened her life before she fell unconscious"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 98,
+"question": "Why did Mrs Bunmi's warm question—"'Ade, if you don't mind, could you please tell us about yourself?'"—cause Ade deep discomfort?",
+"options": [
+"His life was full of painful struggles testing his passion, and he did not know where to begin or how to frame traumatic episodes like Jerry's gun threat and Uncle Deji's temper severing their family bond",
+"He feared Barrister Jide might report him to the NDLEA if he mentioned the cocaine allegation from Uncle Deji's house",
+"He worried Mr Nagoma would look down on him for having been homeless and unemployed after secondary school",
+"He had promised Simi he would never reveal Uncle Deji's financial disagreements to outsiders"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 99,
+"question": "What reflective insight did Mum contribute to the conversation about initiating change?",
+"options": [
+"That true change only happens once we forgive those who wronged us in childhood",
+"That society rarely transforms until its leaders model integrity in public office",
+"That change must begin with us because, most times, those we see around us may simply be reflections of ourselves",
+"That changing one's physical environment is the surest way to attract better companions"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 100,
+"question": "Following Ade's declaration, "'Above all, I will marry who I love,'" what logical clarification was offered to show that love alone is not enough?",
+"options": [
+"Loving someone intensely often blinds young people to family histories and financial debts",
+"Romantic love naturally fades unless reinforced by shared professional ambitions",
+"Choosing a spouse strictly for love usually alienates supportive relatives and mentors",
+"Marrying who you love does not mean hating others, just as loving our neighbours does not mean marrying all our neighbours"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 101,
+"question": "In the conversation about marriage, what truth does the analogy of loving oranges yet carelessly buying an apple seed demonstrate?",
+"options": [
+"Financial stability matters more than romantic affection in long-term unions",
+"Partners naturally grow into compatible people if nurtured patiently over time",
+"Love alone is not the sole determinant of marriage, and constant effort cannot change a fundamentally wrong choice",
+"Family approval should outweigh personal preference when selecting a spouse"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 102,
+"question": "What foundational human capability does Ade affirm at the very start of his habit-change discussion with Jimmy?",
+"options": [
+"That genetic predispositions to addiction can be reversed through medication alone",
+"That memories of past cravings vanish completely after thirty days of confinement",
+"That we have the freedom to change from one habit to another",
+"That surrounding oneself with stricter rules guarantees immediate recovery"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 103,
+"question": "What exact root misunderstanding did Ade diagnose in Jimmy's previous, unsuccessful efforts to overcome his addiction?",
+"options": [
+"Relying too heavily on group therapy instead of isolating himself from other inmates",
+"Expecting immediate praise from his family before proving sustained sobriety",
+"Underestimating the physical strength required to maintain an exercise routine",
+"Trying to shift away from a bad habit without knowing which positive habit to form in its place"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 104,
+"question": "When noting that cocaine can produce a positive effect in the form of dopamine production, what careful clinical qualifier did Ade include?",
+"options": [
+"Only "in small emergencies"",
+"Only "if prescribed"",
+"Only "during early youth"",
+"Only "when combined with rest""
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 105,
+"question": "According to Ade's explanation on Page 58, how does the brain respond step by step when Jimmy replaces negative avoidance with a consistent new practice?",
+"options": [
+"It hears a new word, processes it, and with consistency begins focusing on the new practice to gradually replace the old habit—even if it initially finds it strange",
+"It suppresses old cravings instantly within a single session, provided the exercise is vigorous enough to cause exhaustion",
+"It erases all neural memories of the drug permanently as soon as the written lists are completed",
+"It alternates unpredictably between both habits until medication suppresses the dopamine receptors"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 106,
+"question": "Before writing down cocaine's negative effects on a sheet of paper, what deliberate emotional stance did Ade instruct Jimmy to cultivate toward thoughts of the drug?",
+"options": [
+"Treat them with detached curiosity like a scientist studying a case",
+"Make them irritating to himself",
+"Laugh at them aloud whenever cravings arise",
+"Ignore them completely without ever putting them into words"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 107,
+"question": "What exact opening phrase did Ade tell Jimmy to use when stating cocaine's harms, and what positive statement did Ade pair against Jimmy's fear of hallucinations and losing touch with reality?",
+"options": [
+"Beginning with "I don't want," then replacing that fear with wanting to enhance mental health and increase mental clarity by engaging in exercise",
+"Beginning with "I reject," then replacing that fear with wanting to restore deep sleep and steady breathing through daily jogging",
+"Beginning with "I fear," then replacing that fear with wanting to regain family trust and legal freedom through discipline",
+"Beginning with "I refuse," then replacing that fear with wanting to sharpen physical reflexes and endurance through physiotherapy"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 108,
+"question": "What shared physiological effect did Ade identify between prescribed cocaine use and regular exercise while guiding Jimmy?",
+"options": [
+"Lowering resting blood pressure",
+"Suppressing appetite hormones",
+"Accelerating muscle tissue repair",
+"Producing dopamine"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 109,
+"question": "Besides scheduling exercise at the exact time he would normally sniff cocaine, what written exercise did Ade assign Jimmy?",
+"options": [
+"Recording a daily log of how much money he saved by abstaining",
+"Listing cocaine's negative effects on one sheet and replacing them on another sheet with desired positive effects from exercise",
+"Writing apology letters to everyone harmed by his substance abuse",
+"Drafting a weekly timetable co-signed by his physiotherapist and family"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 110,
+"question": "While coaching Jimmy on replacing drug abuse with healthier routines, what professional resource did Ade advise him to involve, and what candid admission did Jimmy make about exercising?",
+"options": [
+"His prison chaplain; Jimmy admitted he hated physical workouts unless done in a group",
+"His physiotherapy support; Jimmy admitted he liked exercising even though he had not been consistent",
+"His personal nutritionist; Jimmy admitted he had never exercised regularly since secondary school",
+"His family physician; Jimmy admitted he only exercised when forced to during detention"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 111,
+"question": "Which two specific negative effects of cocaine did Jimmy name during his reframing exercise with Ade?",
+"options": [
+"Severe insomnia and permanent memory loss",
+"Violent mood swings and social isolation from his family",
+"Suffering from chronic health disease and experiencing hallucinations or losing touch with reality",
+"Heart palpitations and complete loss of physical coordination"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 112,
+"question": "How did Jimmy react at the conclusion of the positive-replacement exercise with Ade?",
+"options": [
+"He bowed his head quietly and asked Ade to write down the schedule for him",
+"He jerked his elbow in excitement, called Ade a good man, and remarked that it already felt as though he were out",
+"He laughed skeptically and warned Ade that cravings were far harder to overcome at night",
+"He shook Ade's hand solemnly and promised to join a marathon team upon his release"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 113,
+"question": "What explicit request from Jimmy prompted Ade to shift from the sleep-and-idleness analogy into concrete exercise routines?",
+"options": [
+""'Can you speak to Officer Duke about my daily schedule?'"",
+""'Tell me how long it takes before cravings disappear completely.'"",
+""'Give me a list of medicines that can replace cocaine safely.'"",
+""'I need more practicable steps, please.'""
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 114,
+"question": "How did Ade respond when Jimmy candidly admitted he liked exercising even though he had not been consistent?",
+"options": [
+"Ade laughed warmly, telling him he had to like it and expressing gladness that he enjoyed exercise",
+"Ade frowned sternly and warned him that inconsistency was worse than not starting at all",
+"Ade paused to jot down a strict two-hour workout timetable on a sheet of paper",
+"Ade questioned whether Jimmy was only saying that to impress his physiotherapist"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 115,
+"question": "When Ade invited Jimmy to name one negative effect of cocaine, what contemplative posture did Jimmy adopt?",
+"options": [
+"He folded his arms tightly and stared down at his boots in embarrassment",
+"He looked up at the ceiling and rested his chin on his hand, deep in thought",
+"He leaned forward eagerly and tapped his fingers against the wooden bench",
+"He closed his eyes briefly and rubbed his forehead before speaking"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 116,
+"question": "Which exact positive replacement affirmation did Ade supply to counter Jimmy's statement, "'I don't want to suffer from chronic health disease'"?",
+"options": [
+""'I want to build physical strength and discipline by training with my physiotherapist.'"",
+""'I want to cleanse my bloodstream and restore my energy by staying away from bad company.'"",
+""'I want to enhance my mental health and increase my mental clarity by engaging in exercise.'"",
+""'I want to improve my overall health and well-being by engaging in regular exercise.'""
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 117,
+"question": "When counselling Jimmy on breaking addiction, why does Ade compare trying to quit a bad habit without choosing a positive replacement to someone who avoids a bed yet stays idle?",
+"options": [
+"Because idleness leaves a person vulnerable to falling back into the same behaviour regardless of external distance",
+"Because physical exhaustion inevitably weakens a person's moral resolve at night",
+"Because changing one's physical environment is the only reliable cure for dependency",
+"Because willpower is a fixed trait that cannot be trained through routine"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 118,
+"question": "What core psychological lesson lies behind Ade's remark in the idle-sleeper analogy: "'It's not about the sleep; it's about him'"?",
+"options": [
+"Overcoming a bad habit depends on intentionally transforming one's own choices and routines rather than merely staying far from temptation",
+"Exhaustion is strictly a physical medical issue that requires better sleeping quarters",
+"People who fall into addiction cannot be helped by external mentors or physiotherapists",
+"Avoiding physical comfort is the fastest way to prove genuine remorse for past mistakes"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 119,
+"question": "As Ade walked past the multitude of inmates in the prison yard, what did he envision trapped behind the rails?",
+"options": [
+"Broken legal proceedings and forgotten appeals waiting for fair judges",
+"Skilled tradesmen who could rebuild the city's failing infrastructure",
+"Unpublished great books, unproduced songs, unheard voices, and inspirational movies",
+"Young students who had lost their parents before completing secondary school"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 120,
+"question": "As Ade walked past the multitude in the prison yard reflecting on unrealized human potential, what involuntary physical reactions overcame him—and why did the captivity of potential actors and actresses grieve him so deeply?",
+"options": [
+"His breathing quickened and his palms sweated; he mourned that the prison lacked drama classes to rehabilitate them",
+"His eyes misted and his knees weakened; he worried their families had forgotten their artistic gifts",
+"His stride gradually slowed down, his muscles contracted, and a cold shiver ran down his spine; he mourned that great inspirational movies capable of impacting generations remained unproduced",
+"His shoulders slumped and his head throbbed; he feared their talent would be exploited by criminal gangs upon release"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 121,
+"question": "When Ade thought he had silently asked himself what message he would send to people outside, how did a nearby inmate respond?",
+"options": [
+"By quoting Mahatma Gandhi: "Freedom is never dear at any price. It is the breath of life."",
+"By warning him that society rarely listens to lessons learned behind bars",
+"By quoting Nelson Mandela on the endurance of the human spirit",
+"By asking Ade to tell young people to guard their choice of companions"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 122,
+"question": "What caught Ade by surprise when a nearby prison-yard inmate answered his reflective question with Mahatma Gandhi's quote on freedom?",
+"options": [
+"He recognized the inmate's voice as one of Jerry's former associates from the dining room",
+"He had never heard Mahatma Gandhi's name mentioned inside a correctional facility before",
+"He noticed Officer Duke standing directly behind the inmate listening closely",
+"He had believed he asked the question silently to himself, realizing only then that he had spoken it aloud"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 123,
+"question": "What strict time restriction applied when Officer Duke led Mum, Mr Nagoma, Simi, and Ade into the special holding centre for high-risk profiles?",
+"options": [
+"They could only speak to one inmate for a maximum of five minutes",
+"They had to conclude their visit before the midday lock-down bell rang",
+"They were permitted thirty minutes total across the entire corridor",
+"They were not to spend more than ten minutes inside that wing"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 124,
+"question": "Which set of details accurately describes the high-risk inmate whom Mum, Mr Nagoma, Simi, and Ade observed with Officer Duke in the special holding centre?",
+"options": [
+"A frail elderly man awaiting appeal who refused all legal representation and suffered from severe eye trauma",
+"A talkative former businessman who surrendered peacefully and asked to speak with Mrs Bunmi",
+"A towering man with an unkempt afro and bullet-damaged left leg, whose gang members died on arrival at the hospital and who faces trial next Monday",
+"A young gang leader recovering from a car crash who had just confessed to framing Mrs Bunmi"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 125,
+"question": "Which combination of details accurately captures both the posture and communication rule of the high-risk inmate standing trial the following Monday?",
+"options": [
+"He stood gripped to the cell bars shouting at passersby and demanded to speak only with a magistrate",
+"He lay silently on a thin mattress staring at the ceiling and spoke only through handwritten letters to his mother",
+"He sat on the floor turned away from the entrance facing the opposite angle of the walls, and he spoke to no one except his lawyer",
+"He paced back and forth despite his bandaged leg and refused to talk to anyone, including his legal counsel"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 126,
+"question": "What spatial details and collective mood greeted Ade as he caught up with Mum, Mr Nagoma, Simi, and Officer Duke in the special holding centre?",
+"options": [
+"Walking down a crowded hallway filled with shouting guards, he found them arguing softly outside the first cell",
+"Climbing a narrow staircase into an administrative office, he watched them observe the inmate through a glass partition",
+"Walking through a desolate corridor past a few empty cells, he found them standing quietly in front of the last cell with eyes fixed inward while only Officer Duke murmured",
+"Crossing an open courtyard beside the prison infirmary, he saw them seated on benches taking notes as the inmate spoke"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 127,
+"question": "Which specific clinical details did Ade notice on the bare back and left leg of the towering high-risk inmate?",
+"options": [
+"Fresh burn marks across his shoulders and a plaster cast immobilizing his fractured left ankle",
+"Healing wounds with associated scars on his bare back, and tattered skin with circular scars and sutures on his left leg indicating surgery to remove bullets",
+"Deep surgical stitches running down his spine and a metal brace strapped around his right knee",
+"Recent bruises across his ribcage and an untreated laceration wrapped in a makeshift bandage on his calf"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 128,
+"question": "Why was Mrs Deji's earlier bilateral retinal detachment originally pronounced irreversible by her doctor?",
+"options": [
+"The surgical equipment needed for retinal repair was unavailable in the country",
+"She refused to undergo a second procedure out of fear of anesthesia",
+"A hospital infection permanently destroyed her optic nerves immediately after surgery",
+"Her family mistook the gradual swelling and floaters for normal post-operative reactions and delayed seeking treatment"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 129,
+"question": "Complications from a previous surgery for which specific condition led to Mrs Deji's complex retinal detachment?",
+"options": [
+"Advanced glaucoma",
+"Endophthalmitis",
+"Diabetic retinopathy",
+"Macular degeneration"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 130,
+"question": "What temporary visual outcome followed Mrs Deji's earlier eye operation before total blindness set in, and over what timeframe did she lose sight in both eyes?",
+"options": [
+"Her vision returned with crystal clarity for six months before failing abruptly overnight",
+"She remained completely blind in her left eye from day one while her right eye faded over two years",
+"She regained full colour vision for a single afternoon before severe pain blinded her within forty-eight hours",
+"She could see briefly though her vision was blurry, and after a few weeks following gradual swelling and floaters she lost vision in both eyes"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 131,
+"question": "Before Mrs Deji's earlier eye surgery, what odds of recovery had the doctor originally quoted her family, and how did they initially interpret her subsequent blindness?",
+"options": [
+"A 60% chance of regaining full vision versus a 40% chance she would not; they resignedly accepted her loss of sight as the unfavourable 40% fate until deciding to revisit the doctor",
+"An 80% chance of success versus a 20% risk of blurriness; they immediately blamed the surgeon and threatened legal action",
+"A 50% chance of partial sight versus a 50% risk of infection; they waited a full year before seeking any follow-up opinion",
+"A 70% chance of full vision versus a 30% chance of retinal tearing; they assumed the floaters meant her eyes were healing rapidly"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 132,
+"question": "When briefing his assembled team of specialists in the doctor's lounge, what probability of restoring the 62-year-old Mrs Deji's vision did Ade estimate?",
+"options": [
+"Thirty percent",
+"Forty percent",
+"Fifty percent",
+"Sixty percent"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 133,
+"question": "Which specialist did Ade task with conducting thorough patient education and obtaining consent, leading the Deji family to believe he was the "angel" sent to them?",
+"options": [
+"Dr Ahmad, the anesthesiologist",
+"Dr Amaka, the retina specialist",
+"Dr John Kayode, the surgical nurse practitioner",
+"Dr Eze, the ophthalmologist"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 134,
+"question": "How long did Mrs Deji's complex operation ultimately last compared to the surgical team's original schedule?",
+"options": [
+"Three hours—one hour shorter than the four-hour plan",
+"Four hours—finishing exactly on schedule despite minor complications",
+"Five hours—one extra hour beyond the four-hour plan",
+"Six hours—two extra hours beyond the four-hour plan"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 135,
+"question": "Despite estimating only a 30% chance of restoring Mrs Deji's vision, what specifically boosted Ade's optimism before the operation?",
+"options": [
+"Discovering that Mrs Deji's previous surgeon had misdiagnosed the severity of her scar tissue",
+"Having such a great team of experts around him who were all equally passionate about the surgery",
+"Receiving a reassuring letter from Uncle Deji expressing full faith in his hospital",
+"Knowing that the surgery was scheduled to finish within a brief four-hour window"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 136,
+"question": "Alongside the named specialist physicians in the operating theatre, who else contributed to Mrs Deji's five-hour surgery, and what shared drive carried them through?",
+"options": [
+"Medical students observing from the gallery, motivated by the rarity of Endophthalmitis cases",
+"Hospital administrators assisting with logistics, driven by the desire to build the clinic's reputation",
+"Visiting international consultants, motivated by testing an experimental gas tamponade",
+"A team of skilled nurses, propelled together with the doctors by their collective energy and desire to succeed"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 137,
+"question": "What detail about the surgical team Ade convened in the doctor's lounge highlights the remarkable professional height he had attained?",
+"options": [
+"He flew in surgeons from three foreign countries using a government grant",
+"He directed the procedure at his own hospital and assembled a team of seasoned specialists that included experts who did not even work at his hospital",
+"He persuaded Mrs Deji's former surgeon to serve as his junior assistant in the operating theatre",
+"He had recently been appointed Minister of Health and personally requisitioned a teaching hospital's staff"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 138,
+"question": "Around the polished table in the doctor's lounge, which two specialists sat directly across from Ade?",
+"options": [
+"Dr Eze, the ophthalmologist, and Dr Ahmad, the anesthesiologist",
+"Dr Ahmad, the anesthesiologist, and Dr John Kayode, the surgical nurse practitioner",
+"Dr Amaka, a renowned retina specialist, and Dr John Kayode, a surgical nurse practitioner",
+"Dr Eze, the ophthalmologist, and Dr Amaka, a renowned retina specialist"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 139,
+"question": "During the strategy briefing held a few days before Mrs Deji's surgery, where did Dr Eze and Dr Ahmad sit relative to Ade, and what was each doing?",
+"options": [
+"Dr Eze sat to Ade's left with his brow furrowed in concentration, and Dr Ahmad sat next to him scribbling notes in his notebook",
+"Dr Eze stood beside the projection screen pointing at scans, while Dr Ahmad sat to Ade's right reviewing bloodwork",
+"Dr Ahmad sat directly to Ade's left checking anesthesia charts, while Dr Eze sat at the far end of the table conferring with nurses",
+"Both Dr Eze and Dr Ahmad sat directly across from Ade silently nodding as he outlined the scleral buckling plan"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 140,
+"question": "Which specific technical strategies did Ade and his surgical team deliberate before taking Mrs Deji into the operating room?",
+"options": [
+"Scleral buckling, vitreous removal, membrane peeling, gas tamponade selection, and contingency planning for potential complications",
+"Corneal grafting, laser trabeculoplasty, lens implantation, and intravenous antibiotic flushing",
+"Optic nerve decompression, cataract extraction, tear-duct reconstruction, and artificial iris placement",
+"Cryotherapy alone, topical steroid tapering, sutureless drainage, and hyperbaric oxygen therapy"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 141,
+"question": "How did Ade describe his sense of unity with his colleagues upon entering the operating room, and why was he unable to stop Simi when a nurse later ordered them to move Mrs Deji?",
+"options": [
+"He felt like a general commanding an army; afterward, sheer physical exhaustion left him speechless in the hallway",
+"He felt nervous about his 30% projection; afterward, he stepped aside so Dr Eze could receive the family's gratitude uninterrupted",
+"He felt as though his late father were guiding his scalpel; afterward, Uncle Deji's sudden apology broke his composure",
+"He felt surrounded by extensions of himself; afterward, he was overwhelmed by tears and memories of losing both parents, unable to bear seeing Simi suffer parental loss"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 142,
+"question": "How did Ade deliberately manage his contact with Uncle Deji's household between scheduling the complex retinal surgery and the day of the operation?",
+"options": [
+"He visited their home personally every evening to reassure Uncle Deji and explain each step",
+"He cut off all communication even with Simi so no emotional bias would cloud his surgical judgment",
+"He stayed in touch with Simi while keeping his engagement with the rest of the family to a minimum",
+"He communicated strictly through written updates delivered by Dr Amaka and Dr John Kayode"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 143,
+"question": "What special consideration did Ade arrange for Simi and Uncle Deji on surgery day, and how did Dr Eze and Dr Ahmad contribute inside the operating room?",
+"options": [
+"He invited them to watch from an observation gallery; inside, Dr Eze handled membrane peeling while Dr Ahmad monitored ocular pressure",
+"He asked them to remain at home until the recovery phase; inside, Dr Eze directed the nursing team while Dr Ahmad prepared the gas tamponade",
+"He seated them in the main outpatient lounge; inside, Dr Eze performed patient intake while Dr Ahmad assisted with vitreous removal",
+"He arranged a room where they waited, hoped, and prayed; inside, Dr Eze expertly managed ocular health while Dr Ahmad tailored the anesthesia to Mrs Deji's needs"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 144,
+"question": "When Ade embraced Simi while discussing Mrs Deji's condition, how did he frame his feelings toward the aunt who had once driven him out?",
+"options": [
+"He admitted he still resented her harshness but was helping strictly out of loyalty to Uncle Deji",
+"He asked Simi never to tell her mother who financed the operation so she would not feel indebted",
+"He explained that medical ethics obliged him to treat enemies and loved ones without distinction",
+"He told Simi that her mother and father were his parents too, adding he would not forget the small impact Mrs Deji had on his life"
+],
+"correctAnswerIndex": 3
+},
+{
+"id": 145,
+"question": "What tender physical gesture did Mrs Deji make right before reassuring Simi that she felt better and commending Dr Eze?",
+"options": [
+"She squeezed Simi's fingers softly and kissed her forehead",
+"She brushed the tears from Simi's cheeks with her thumb",
+"She wrapped her hand around Simi",
+"She beckoned Uncle Deji and Simi to hold hands beside her bed"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 146,
+"question": "What poignant dramatic irony crowns the closing scene as Mrs Deji wraps her hand around Simi and praises Dr Eze?",
+"options": [
+"She credits Dr Eze for restoring her well-being, completely unaware that Ade—the nephew she once kicked away and cast onto the streets—orchestrated the specialist team and led her sight-saving operation",
+"She thanks Dr Eze believing the surgery took only an hour, unaware that Uncle Deji had left the hospital halfway through",
+"She tells Simi she is fully cured even though the surgical team has already concluded the procedure failed completely",
+"She praises Dr Eze for waiving the hospital fees, unaware that Mr Nagoma and Barrister Jide secretly paid for her care"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 147,
+"question": "Which striking full-circle contrast highlights the extraordinary arc captured in the subtitle "Journey of Reclamation and Rise"?",
+"options": [
+"Ade begins the book struggling to pass his WAEC exams and finishes as a university professor lecturing on resilience",
+"In Chapter One Ade explicitly notes he was "not a healthcare professional" watching helplessly as his father died, yet by the climax he directs a complex eye surgery at his own hospital",
+"In Chapter One Uncle Deji refuses to drive Ade's father to the hospital, yet by the climax he begs Ade to treat his wife",
+"Ade starts the story working at a three-storey hotel and concludes by purchasing De-Classic Group alongside Mrs Bunmi"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 148,
+"question": "Considering that Ade's biological mother passed away shortly after giving birth to him, what does his repeated affectionate use of "Mum" during the later chapters signify?",
+"options": [
+"He gained a deeply supportive surrogate mother figure later in his life, sharply contrasting with his earlier rejection by Mrs Deji",
+"He reconciled completely with Mrs Deji prior to the prison visit and began calling her "Mum"",
+"He was recalling recorded voice advice his biological mother had left behind before her death",
+"He adopted an honorary title commonly given to every senior female member of De-Classic Group"
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 149,
+"question": "What stark transformation separates Jerry's first appearance in Chapter One from his later appearance in Chapter Five?",
+"options": [
+"He begins as an intimidating street gang leader and later reforms into a devoted student of Ade's father",
+"He first appears in a flashback attentively debating hard work and blocks with Ade's father, yet later sits unmoved among armed men displaying a briefcase of cash",
+"He begins as Ade's jealous cousin competing for Uncle Deji's approval and later becomes a courtroom witness against Mr Dominic",
+"He first appears as a hospital orderly helping Ade's father and later becomes a high-risk inmate awaiting trial"
+],
+"correctAnswerIndex": 1
+},
+{
+"id": 150,
+"question": "What poignant contrast in Uncle Deji's character emerges between the Monday morning highway emergency and the cocaine confrontation?",
+"options": [
+"On the highway he panicked and froze in terror, whereas at home he calmly investigated the wrapped powder before deciding",
+"On the highway he prioritized his own safety over his brother's, whereas at home he shielded Ade fiercely from Mrs Deji's wrath",
+"On the highway he showed swift, protective composure to save Ade's father, whereas during the bag search he yielded to uncontrollable temper and abandoned the nephew he had vowed to care for",
+"On the highway he leaned heavily on Ade for directions, whereas at home he deferred entirely to David's legal judgment"
+],
+"correctAnswerIndex": 2
+},
+{
+"id": 151,
+"question": "Which exact descriptive phrase does Ade use for both his own eyes while watching Uncle Deji's fear and Uncle Deji's eyes when breaking the fatal news?",
+"options": [
+""Clouded eyes"",
+""Pale eyes"",
+""Panicked eyes"",
+""Weary eyes""
+],
+"correctAnswerIndex": 0
+},
+{
+"id": 152,
+"question": "What sharp contrast in labels highlights how abruptly Ade's standing collapsed inside Uncle Deji's home?",
+"options": [
+"Uncle Deji called him a "brilliant scholar" on Monday, while David called him a "thief" on Saturday",
+"Uncle Deji had praised him as a "disciplined and hardworking boy," whereas Mrs Deji branded him a "bad child" as she drove him out",
+"Mrs Deji once referred to him as "my eldest son," whereas Uncle Deji dismissed him as a "stranger"",
+"Neighbours admired him as a "promising youth," whereas Mr Fredrick later called him "reckless""
+],
+"correctAnswerIndex": 1
+}
+]
+}
