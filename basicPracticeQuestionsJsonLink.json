@@ -1,457 +1,66 @@
 {
-"quizTitle": "Wounds to Wings_001",
-"totalDurationSeconds": 1672,
-"questions": [
-{
-"id": 1,
-"question": "What specific academic achievement was the planned trip to the zoo meant to celebrate?",
-"options": [
-"Earning a full scholarship to study medicine at a prestigious university",
-"Topping his graduating class with distinctions in all seven science subjects",
-"Scoring eight 'A's and one 'B' across nine subjects in his WAEC examinations",
-"Winning a national essay competition that fulfilled a promise to his father"
-],
-"correctAnswerIndex": 2
-},
-{
-"id": 2,
-"question": "On what day and time did Ade's father suffer the sudden seizure behind the wheel?",
-"options": [
-"Monday morning",
-"Saturday morning",
-"Friday evening",
-"Sunday afternoon"
-],
-"correctAnswerIndex": 0
-},
-{
-"id": 3,
-"question": "How did Uncle Deji react the moment Ade's father began fumbling at the steering wheel?",
-"options": [
-"He pulled the emergency handbrake and flagged down a passing ambulance",
-"He leaned across to press the brake pedal while calling the emergency unit on his phone",
-"He instructed Ade to steady his father from the back seat while he guided the car into a clinic",
-"He grabbed the steering wheel, parked the car, switched seats, and sped to the nearest hospital"
-],
-"correctAnswerIndex": 3
-},
-{
-"id": 4,
-"question": "Which two emergency interventions did the nurses attempt on Ade's father at the Accident and Emergency Unit?",
-"options": [
-"Administering an adrenaline injection and placing him on an oxygen ventilator",
-"Applying defibrillator paddles and clearing his airway with a suction tube",
-"Stabilizing his neck on a stretcher and initiating an intravenous fluid drip",
-"Performing an abdominal upthrust from behind and administering cardiopulmonary resuscitation"
-],
-"correctAnswerIndex": 3
-},
-{
-"id": 5,
-"question": "While waiting outside the hospital ward, why did Ade repeatedly try to push away his inner doubts about his father's survival?",
-"options": [
-"He feared Uncle Deji would scold him for showing weakness in public",
-"He felt as though entertaining those thoughts alone could cause the dreaded outcome to happen",
-"A nurse had warned him that negative emotions would distress his father",
-"He wanted to remain composed enough to remember the medical steps being taken"
-],
-"correctAnswerIndex": 1
-},
-{
-"id": 6,
-"question": "Before Uncle Deji even spoke in the waiting room, what led Ade to suspect something had gone terribly wrong?",
-"options": [
-"It was too early for a break with no sign of recovery, and Uncle Deji should have remained closer to the medical team",
-"A doctor had already walked past the doorway shaking his head in silence",
-"Uncle Deji returned carrying his father's personal belongings from the emergency ward",
-"The shouting and hurried footsteps inside the ward had abruptly stopped"
-],
-"correctAnswerIndex": 0
-},
-{
-"id": 7,
-"question": "In Ade's father's parable about Agbara and Ara, what do the blocks and a single piece of a block represent?",
-"options": [
-"Financial wealth and the daily savings required to sustain it",
-"Life's unexpected crises and the resilience needed to endure them",
-"Personal goals and the simplest unit into which they can be broken down",
-"Family obligations and the individual sacrifices owed to one's relatives"
-],
-"correctAnswerIndex": 2
-},
-{
-"id": 8,
-"question": "Why did Ade's father credit Ara—rather than Agbara—with demonstrating genuine hard work?",
-"options": [
-"Ara negotiated better terms with the consultant before beginning the task",
-"Ara moved one block each day, sacrificing distractions like partying, gists, and time with friends to finish",
-"Ara recruited others to share the workload instead of attempting it alone",
-"Ara carried heavier loads over a shorter distance without complaining"
-],
-"correctAnswerIndex": 1
-},
-{
-"id": 9,
-"question": "According to Ade's father, how is true hard work distinguished from self-sabotage?",
-"options": [
-"It requires exhausting one's physical limits to prove commitment to observers",
-"It depends on avoiding risks until guaranteed compensation is secured",
-"It focuses on completing multiple major tasks simultaneously to save time",
-"It means doing the right thing at the right time, regardless of what it costs"
-],
-"correctAnswerIndex": 3
-},
-{
-"id": 10,
-"question": "What earlier bereavement from Ade's own childhood resurfaces in his mind much later while watching Simi grieve over her mother?",
-"options": [
-"His mother passed away shortly after giving birth to him",
-"His younger sibling died during an illness before he finished secondary school",
-"His grandmother raised him until she collapsed before his WAEC exams",
-"His mother left the family following a bitter dispute with Uncle Deji"
-],
-"correctAnswerIndex": 0
-},
-{
-"id": 11,
-"question": "What sobering realization is constantly reawakened in Ade whenever he recalls Uncle Deji shouting \"HE'S CHOKING, PLEASE!\" at the hospital?",
-"options": [
-"The fragility of extended family loyalties during a crisis",
-"The mortality of life",
-"The inadequacy of emergency healthcare facilities",
-"The unpredictability of long-distance road travel"
-],
-"correctAnswerIndex": 1
-},
-{
-"id": 12,
-"question": "Which sensory details capture the peaceful mood of the morning drive just before Ade's father suffered his seizure?",
-"options": [
-"Birds chirping over the open highway and a cool breeze blowing through the windows",
-"Soft gospel music playing on the car radio while the early sun warmed the dashboard",
-"Children laughing along the roadside as market stalls opened for Monday trade",
-"The road stretching ahead, serenaded by the drone of the engine and the tyres humming along the road"
-],
-"correctAnswerIndex": 3
-},
-{
-"id": 13,
-"question": "What exact physical symptoms first signaled that Ade's father was suffering a seizure behind the steering wheel?",
-"options": [
-"His eyes widened, his lips parted in a ragged gasp, and his face stretched taut with rigid muscles as though trying to scream without sound",
-"His head slumped suddenly against the window while his foot pressed down uncontrollably on the accelerator",
-"His shoulders shook violently, foam appeared at the corners of his mouth, and he called out Uncle Deji's name",
-"His hands locked stiffly at the top of the wheel while his eyes rolled upward and his breathing ceased altogether"
-],
-"correctAnswerIndex": 0
-},
-{
-"id": 14,
-"question": "How did Ade's father react from the stretcher when Ade cried out, \"Daddy, you are not dying!\"?",
-"options": [
-"He lifted a trembling hand to squeeze Ade's wrist before losing consciousness",
-"He nodded faintly and whispered a brief prayer for Ade's future",
-"He stared back with pale, panicked eyes streaming tears, visibly longing to speak yet unable to utter a word",
-"He turned his face weakly toward Uncle Deji as though entrusting Ade to his care"
-],
-"correctAnswerIndex": 2
-},
-{
-"id": 15,
-"question": "While waiting anxiously outside the emergency ward, what impossible thought crossed Ade's mind out of desperate need for his father?",
-"options": [
-"Asking the doctors to transfer his father to a private clinic immediately",
-"Wishing he could undo the WAEC celebration so they had never left home",
-"Hoping he could trade his academic success for a second chance at the morning",
-"Wishing he could share his own breath with his father to restore his life"
-],
-"correctAnswerIndex": 3
-},
-{
-"id": 16,
-"question": "According to Ade's observation inside the Accident and Emergency Unit, what psychological effect can seeing fear on the faces of medical professionals produce in bystanders?",
-"options": [
-"It can evoke a sense of numbness in those concerned",
-"It can provoke panic and anger toward the hospital administration",
-"It can inspire relatives to pray louder and stay physically closer to the patient",
-"It can create false confusion about whether the nurses are properly trained"
-],
-"correctAnswerIndex": 0
-},
-{
-"id": 17,
-"question": "Which involuntary physical cues revealed Uncle Deji's overwhelming terror as he stood watching the doctors and nurses treat Ade's father?",
-"options": [
-"Pacing frantically across the corridor while wiping sweat from his forehead",
-"Trembling hands, fingers clenched into impotent fists at his sides, and rapid, shallow breathing",
-"Covering his face with both palms while murmuring prayers under his breath",
-"Leaning heavily against the ward wall with his knees buckling beneath him"
-],
-"correctAnswerIndex": 1
-},
-{
-"id": 18,
-"question": "Who besides Ade actively questioned and challenged Ade's father during the parable of Agbara and Ara?",
-"options": [
-"Simi, who wondered whether the consultant had been unfair to Agbara",
-"Jerry, who asked what happened to the blocks and frowned that Agbara went unpaid despite working hard",
-"David, who argued that carrying five blocks at once showed superior physical courage",
-"Uncle Deji, who remarked that both men should have demanded half their pay upfront"
-],
-"correctAnswerIndex": 1
-},
-{
-"id": 19,
-"question": "In the block-carrying parable, why did Agbara fail to get paid even though he hauled five blocks simultaneously?",
-"options": [
-"Two of the blocks shattered along the path before he could deliver them",
-"The consultant penalized him for violating the daily quota rule",
-"By the time Agbara finally arrived, the consultant had already left",
-"Ara had already claimed the full contract sum earlier that afternoon"
-],
-"correctAnswerIndex": 2
-},
-{
-"id": 20,
-"question": "What immediate physical sensations hit Ade the moment Uncle Deji whispered, \"The doctors tried. They could not save him\"?",
-"options": [
-"He froze speechless as his ears itched and a cold shiver ran down his spine, jolting him out of his reverie",
-"His vision darkened instantly and he collapsed onto the waiting-room bench sobbing",
-"His chest tightened painfully and he bolted out of the hospital doors into the parking lot",
-"His hands began trembling uncontrollably while he repeatedly demanded to see the doctor himself"
-],
-"correctAnswerIndex": 0
-},
-{
-"id": 21,
-"question": "What is the exact title of Chapter One, which recounts the abrupt collapse of Ade's celebratory outing?",
-"options": [
-"Shadows of Mortality",
-"The Road to the Zoo",
-"Reality Check",
-"A Sudden Silence"
-],
-"correctAnswerIndex": 2
-},
-{
-"id": 22,
-"question": "How does Ade succinctly capture the bitter verbal irony at the heart of his father's Monday morning gift?",
-"options": [
-"It was meant as his father's reward for making him proud, yet it ended up making him fatherless",
-"It was planned to celebrate his independence, yet it left him entirely dependent on strangers",
-"It was designed to showcase his father's wealth, yet it stripped the household of its savings",
-"It was scheduled to bring the extended family closer, yet it caused his relatives to abandon him"
-],
-"correctAnswerIndex": 0
-},
-{
-"id": 23,
-"question": "Why was Uncle Deji able to prevent an immediate crash the instant Ade's father began fumbling at the steering wheel?",
-"options": [
-"He had already taken over driving earlier on the highway due to heavy traffic",
-"Ade shouted a warning from the front passenger seat before the car drifted off the road",
-"The car had slowed down at a roundabout right outside the hospital entrance",
-"He was sitting beside Ade's father and noticed early enough to grab the steering wheel"
-],
-"correctAnswerIndex": 3
-},
-{
-"id": 24,
-"question": "Which literary device is illustrated in Ade's description of \"the tyres screeching in protest\" as the car swerved?",
-"options": [
-"Hyperbole exaggerating the speed at which the vehicle was travelling",
-"Personification attributing human resistance to the vehicle's tyres",
-"Metaphor equating the car's engine with a grieving human voice",
-"Onomatopoeia imitating the sirens of the approaching hospital unit"
-],
-"correctAnswerIndex": 1
-},
-{
-"id": 25,
-"question": "What happened to Ade's father's seizure while Uncle Deji sped toward the nearest hospital with focused force?",
-"options": [
-"It intensified sharply until they reached the emergency room doors",
-"It gradually stopped during the drive",
-"It subsided briefly before returning twice as violently at the hospital gate",
-"It ceased only after a nurse administered cardiopulmonary resuscitation"
-],
-"correctAnswerIndex": 1
-},
-{
-"id": 26,
-"question": "Outside the emergency ward, what two outward measures did Ade take to mask his private doubts about his father's survival?",
-"options": [
-"He tried to put up a bold front and prophesied aloud",
-"He paced briskly along the corridor and recited hymns from memory",
-"He gripped Uncle Deji's hand tightly and questioned every passing doctor",
-"He forced a calm smile and assured the nurses that his father was strong"
-],
-"correctAnswerIndex": 0
-},
-{
-"id": 27,
-"question": "Despite the hospital staff's coordinated teamwork, what subtle cues on the two attending nurses signaled to Ade how desperate the situation was?",
-"options": [
-"Both nurses avoided making eye contact with Uncle Deji and spoke only in hushed whispers",
-"One nurse dropped her stethoscope while the other repeatedly checked her wristwatch",
-"Both nurses hesitated before touching the stretcher and called loudly for senior consultants",
-"The nurse performing the upthrust above his navel had quivering hands, and the CPR nurse's facial expression showed her effort was virtually helpless"
-],
-"correctAnswerIndex": 3
-},
-{
-"id": 28,
-"question": "Structurally, why does the narrative on Page 5 cut abruptly from a nurse saying \"He will be fine\" to a conversation with Ade's father and Jerry about Agbara and Ara?",
-"options": [
-"It flashes forward to an unrelated lesson Ade later teaches his own younger brother",
-"It reveals that Ade's father momentarily recovered consciousness to tell one last parable",
-"It captures a reverie or flashback playing in Ade's mind while waiting, from which Uncle Deji's fatal news later jolts him",
-"It introduces a parallel subplot taking place simultaneously at Ade's former secondary school"
-],
-"correctAnswerIndex": 2
-},
-{
-"id": 29,
-"question": "How did Uncle Deji physically approach and speak to Ade in the waiting room when delivering the devastating news about his father?",
-"options": [
-"He placed one arm on Ade's shoulder, stared into his eyes through clouded eyes, and whispered in a trembling voice",
-"He knelt beside Ade's chair, gripped both of his wrists, and spoke loudly to hold back his own sobs",
-"He stood rigidly by the doorway with his arms folded and cleared his throat before breaking the silence",
-"He sat silently beside Ade for several minutes before handing him a doctor's written report"
-],
-"correctAnswerIndex": 0
-},
-{
-"id": 30,
-"question": "Which combination of income sources enabled Mrs Deji to out-earn her husband and dominate the household?",
-"options": [
-"Her career as a lawyer and her drink business",
-"Her real estate investments and a catering enterprise",
-"Her senior hospital position and an imported fabric trade",
-"Her work as a magistrate and shares in a conglomerate"
-],
-"correctAnswerIndex": 0
-},
-{
-"id": 31,
-"question": "During an uncontrolled argument with Uncle Deji, what percentage of the children's previous school fees did Mrs Deji claim he had contributed?",
-"options": [
-"Fifteen percent",
-"Twenty-five percent",
-"Thirty percent",
-"Forty percent"
-],
-"correctAnswerIndex": 2
-},
-{
-"id": 32,
-"question": "Immediately after accidentally walking out into the tail end of Uncle and Mrs Deji's heated argument, why did Ade feel a measure of relief?",
-"options": [
-"Mrs Deji quickly apologized to her husband in Ade's presence",
-"Simi was not at home to witness the embarrassing scene",
-"Uncle Deji redirected the conversation toward Ade's university admission",
-"David intervened to calm his mother down before things escalated further"
-],
-"correctAnswerIndex": 1
-},
-{
-"id": 33,
-"question": "How long did Ade remain stuck at home washing plates and cleaning before Mr and Mrs Deji called him into the dining room one Saturday morning?",
-"options": [
-"Three months",
-"Six months",
-"Nine months",
-"One year"
-],
-"correctAnswerIndex": 3
-},
-{
-"id": 34,
-"question": "What core principle was illustrated by the artwork of the fearless hunter that Ade closely examined?",
-"options": [
-"Physical strength always triumphs when paired with patience",
-"Leadership requires delegating danger to those with specialized training",
-"Having reasons that are greater than one's reality",
-"Victory is sweeter when achieved without help from one's community"
-],
-"correctAnswerIndex": 2
-},
-{
-"id": 35,
-"question": "In the tale of the strange wolf terrorizing the village farmers, how did the villagers respond to the earlier hunters who returned wounded and defeated?",
-"options": [
-"They banished the defeated hunters for failing the king's decree",
-"They pitied them and shared their stored farm produce with them as compensation",
-"They mocked them and refused to allow them back into the village square",
-"They pooled funds to hire mercenaries from a neighbouring kingdom"
-],
-"correctAnswerIndex": 1
-},
-{
-"id": 36,
-"question": "What pivotal shift in mindset enabled the fearless hunter to defeat the wolf on his second attempt?",
-"options": [
-"Recognizing that the pain would be his alone while the solution would bring peace and joy to many souls—and to him in old age",
-"Realizing the king would reward him with vast farmlands and status if he succeeded",
-"Studying the wolf's nocturnal habits so he could ambush it without suffering injury",
-"Deciding to retaliate after the wolf destroyed his own family's grain storage"
-],
-"correctAnswerIndex": 0
-},
-{
-"id": 37,
-"question": "What missing personal item prompted Mrs Deji to demand that everyone bring out their bags for inspection?",
-"options": [
-"Her diamond wristwatch",
-"Her pearl necklace",
-"Her silver wedding band",
-"Her golden bracelet"
-],
-"correctAnswerIndex": 3
-},
-{
-"id": 38,
-"question": "What \"evidence\" did Mrs Deji cite in tears to convince Uncle Deji that Ade was corrupting their children behind their backs?",
-"options": [
-"A handwritten note she claimed was tucked beside the wrapped paper",
-"Ade's refusal to open his bag until Uncle Deji left the dining table",
-"The fact that David immediately recognized the spilled white powder as cocaine",
-"Reports from neighbours who had seen Ade speaking with strangers near the gate"
-],
-"correctAnswerIndex": 2
-},
-{
-"id": 39,
-"question": "Why did Mrs Deji snatch the telephone out of Uncle Deji's hands when he threatened to summon the NDLEA?",
-"options": [
-"She doubted the white substance was actually an illegal drug",
-"She feared an arrest at the house would ruin her reputation as a lawyer",
-"She claimed involving the NDLEA might be brutal and urged sending Ade away instead",
-"She wanted to question David privately before involving law enforcement"
-],
-"correctAnswerIndex": 2
-},
-{
-"id": 40,
-"question": "How is Uncle Deji's professional life described in comparison with his wife's commanding financial position?",
-"options": [
-"He worked as a retired civil servant relying largely on rental income",
-"He managed a local transport depot that struggled to break even",
-"He served as a junior accountant in a firm owned by Mrs Deji's family",
-"He was a small-profile businessman who travelled frequently for business meetings"
-],
-"correctAnswerIndex": 3
-},
-{
-"id": 41,
-"question": "How did Mrs Deji physically behave the moment she heard Ade step out of his room during her explosive argument with Uncle Deji?",
-"options": [
-"She raised her voice further and ordered Ade to return immediately to the kitchen",
-"She slowly dropped the hand she had pointed at her husband, perspired in barely contained anger, and walked briskly into her room",
-"She burst into tears and appealed to Ade to confirm how hard she worked for the household",
-"She sat down abruptly at the dining table and pretended to be reviewing legal files"
-],
-"correctAnswerIndex": 1
+  "quizTitle": "General Knowledge Practice",
+  "totalDurationSeconds": 120,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the capital city of France?",
+      "options": ["London", "Berlin", "Paris", "Madrid"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "id": 2,
+      "question": "Which planet is known as the Red Planet?",
+      "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": 3,
+      "question": "What is the largest ocean on Earth?",
+      "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+      "correctAnswerIndex": 3
+    },
+    {
+      "id": 4,
+      "question": "Who wrote the play 'Romeo and Juliet'?",
+      "options": ["Charles Dickens", "William Shakespeare", "Jane Austen", "Mark Twain"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "id": 5,
+      "question": "What is the chemical symbol for gold?",
+      "options": ["Au", "Ag", "Fe", "Cu"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": 6,
+      "question": "How many continents are there on Earth?",
+      "options": ["5", "6", "7", "8"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "id": 7,
+      "question": "What is the speed of light approximately?",
+      "options": ["300,000 km/s", "150,000 km/s", "1,000 km/s", "30,000 km/s"],
+      "correctAnswerIndex": 0
+    },
+    {
+      "id": 8,
+      "question": "Which organ is responsible for pumping blood throughout the body?",
+      "options": ["Brain", "Liver", "Heart", "Lungs"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "id": 9,
+      "question": "What year did World War II end?",
+      "options": ["1943", "1944", "1945", "1946"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "id": 10,
+      "question": "What is the smallest prime number?",
+      "options": ["0", "1", "2", "3"],
+      "correctAnswerIndex": 2
+    }
+  ]
 }
-]
-}  
